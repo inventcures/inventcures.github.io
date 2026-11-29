@@ -1,0 +1,273 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.082
+A tumour measures fifty-seven millimetres
+across.
+
+00:00:03.082 --> 00:00:06.730
+After treatment and surgery, the scan
+shows nothing left.
+
+00:00:06.730 --> 00:00:09.183
+Later, it measures thirty millimetres.
+
+00:00:09.583 --> 00:00:12.381
+Thirty is about half of fifty-seven.
+
+00:00:12.381 --> 00:00:15.566
+So is this a tumour that shrank by half?
+
+00:00:15.566 --> 00:00:17.820
+Or a tumour that is growing?
+
+00:00:17.820 --> 00:00:20.850
+Pause, and decide which you would say.
+
+00:00:24.250 --> 00:00:28.886
+Oncologists have a rulebook for exactly
+this question, called RECIST.
+
+00:00:28.886 --> 00:00:35.000
+It has three parts: what to measure, which
+lesions to follow, and what to compare
+against.
+
+00:00:36.000 --> 00:00:39.268
+A lesion is any spot of tumour on a scan.
+
+00:00:39.268 --> 00:00:46.842
+RECIST asks for one number per lesion: the
+longest straight line across it, on a
+single slice.
+
+00:00:46.842 --> 00:00:49.233
+That is the longest diameter.
+
+00:00:49.633 --> 00:00:51.735
+Lymph nodes are the exception.
+
+00:00:51.735 --> 00:00:55.097
+Even a healthy node has a size you can
+measure.
+
+00:00:55.097 --> 00:00:58.249
+So a node is measured across its short
+side.
+
+00:00:58.249 --> 00:01:04.133
+Under ten millimetres is normal, and it
+only counts as a target at fifteen or
+more.
+
+00:01:05.133 --> 00:01:08.208
+Now imagine a first scan with seven
+lesions.
+
+00:01:08.208 --> 00:01:13.380
+Four in the liver: forty, thirty-two,
+twenty-five and twelve millimetres.
+
+00:01:13.380 --> 00:01:15.267
+One in the lung, eighteen.
+
+00:01:15.267 --> 00:01:18.412
+One lymph node, seventeen on its short
+side.
+
+00:01:18.412 --> 00:01:19.600
+And one in bone.
+
+00:01:20.000 --> 00:01:22.551
+RECIST does not add up all of them.
+
+00:01:22.551 --> 00:01:28.164
+It picks a sample: at most five lesions,
+and at most two from any one organ.
+
+00:01:28.164 --> 00:01:33.267
+Choose the largest ones that can be
+measured the same way every time.
+
+00:01:33.667 --> 00:01:37.924
+So the liver gives its two largest, forty
+and thirty-two.
+
+00:01:37.924 --> 00:01:40.911
+The lung nodule and the node join them.
+
+00:01:40.911 --> 00:01:45.617
+This bone lesion has no soft mass to
+measure, so it stays out.
+
+00:01:46.017 --> 00:01:47.456
+Add the four targets.
+
+00:01:47.456 --> 00:01:49.855
+One hundred and seven millimetres.
+
+00:01:49.855 --> 00:01:52.734
+This is the sum of diameters at baseline.
+
+00:01:52.734 --> 00:01:55.133
+The other lesions are non-targets.
+
+00:01:55.133 --> 00:01:57.600
+They are watched, but not measured.
+
+00:01:58.000 --> 00:01:59.691
+Think of an opinion poll.
+
+00:01:59.691 --> 00:02:04.833
+You follow a fixed sample of voters, and
+you never swap the sample halfway.
+
+00:02:05.833 --> 00:02:08.000
+Now follow that sum over time.
+
+00:02:08.000 --> 00:02:10.817
+Shrinking is judged from the baseline.
+
+00:02:10.817 --> 00:02:14.861
+A fall of thirty percent or more is a
+partial response.
+
+00:02:14.861 --> 00:02:19.483
+Thirty percent off one hundred and seven
+is about seventy-five.
+
+00:02:19.883 --> 00:02:22.447
+Suppose a later scan reads sixty.
+
+00:02:22.447 --> 00:02:26.952
+That is a fall of forty-four percent: a
+partial response.
+
+00:02:26.952 --> 00:02:32.700
+Sixty is the smallest sum so far, and that
+low point is called the nadir.
+
+00:02:33.100 --> 00:02:35.056
+Growth is judged differently.
+
+00:02:35.056 --> 00:02:38.699
+It is measured from the nadir, not from
+the baseline.
+
+00:02:38.699 --> 00:02:45.916
+Progression means the sum rises at least
+twenty percent above the nadir, and by at
+least five millimetres.
+
+00:02:45.916 --> 00:02:48.817
+Twenty percent above sixty is seventy-two.
+
+00:02:49.217 --> 00:02:51.275
+The next scan reads seventy-four.
+
+00:02:51.275 --> 00:02:54.830
+That is still thirty-one percent below
+where we started.
+
+00:02:54.830 --> 00:02:56.826
+But it has crossed seventy-two.
+
+00:02:56.826 --> 00:02:59.133
+RECIST calls it progressive disease.
+
+00:02:59.533 --> 00:03:02.117
+Shrinkage is judged from the start.
+
+00:03:02.117 --> 00:03:05.512
+Growth is judged from the best point
+reached.
+
+00:03:05.512 --> 00:03:09.867
+A returning tumour cannot hide behind how
+big it once was.
+
+00:03:10.267 --> 00:03:11.393
+Three more rules.
+
+00:03:11.393 --> 00:03:14.309
+Any new lesion means progression by
+itself.
+
+00:03:14.309 --> 00:03:18.086
+So does a non-target lesion that has
+unmistakably grown.
+
+00:03:18.086 --> 00:03:21.332
+A complete response means every target has
+gone.
+
+00:03:21.332 --> 00:03:23.917
+Anything in between is stable disease.
+
+00:03:24.917 --> 00:03:26.233
+Back to our puzzle.
+
+00:03:26.233 --> 00:03:28.796
+Fifty-seven, then zero, then thirty.
+
+00:03:28.796 --> 00:03:32.953
+From the baseline, thirty is a fall of
+forty-seven percent.
+
+00:03:32.953 --> 00:03:35.517
+That sounds like a partial response.
+
+00:03:35.917 --> 00:03:37.549
+But the nadir is zero.
+
+00:03:37.549 --> 00:03:42.223
+From zero, thirty millimetres is growth of
+far more than five.
+
+00:03:42.223 --> 00:03:45.413
+So the draft label is progressive disease.
+
+00:03:45.413 --> 00:03:46.971
+Both views are true.
+
+00:03:46.971 --> 00:03:50.383
+RECIST chooses the one that warns you
+sooner.
+
+00:03:51.383 --> 00:03:55.819
+TumorTrack applies this same arithmetic,
+with three differences.
+
+00:03:55.819 --> 00:04:00.463
+It follows the one site you mark, so its
+sum is a single diameter.
+
+00:04:00.463 --> 00:04:05.176
+It measures on the PET scan, where the
+tissue is active, not on CT.
+
+00:04:05.176 --> 00:04:08.433
+And it cannot see a new lesion somewhere
+else.
+
+00:04:08.833 --> 00:04:11.837
+That is why its label is only a draft.
+
+00:04:11.837 --> 00:04:14.920
+It is an estimate made by AI software.
+
+00:04:14.920 --> 00:04:19.583
+A clinician must confirm it before any
+treatment decision.
+
+00:04:19.983 --> 00:04:22.123
+So, three things to remember.
+
+00:04:22.123 --> 00:04:23.672
+One line per lesion.
+
+00:04:23.672 --> 00:04:25.886
+A fixed sample of up to five.
+
+00:04:25.886 --> 00:04:31.567
+And two reference points: the baseline for
+shrinking, the nadir for growing.

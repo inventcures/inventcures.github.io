@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Ashish Makani" />
+  <meta name="description" content="Resume of Ashish Makani (tp53) — Research Engineer at the intersection of Machine Learning, Medicine, and Drug Discovery." />
+  <title>Ashish Makani's Resume</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Source+Code+Pro:wght@400&display=swap" rel="stylesheet" />
+
+  <style>
+    @page {
+      size: letter portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --page-width: 8.5in;
+      --page-height: 11in;
+      --margin-top: 0.55in;
+      --margin-bottom: 0.48in;
+      --margin-right: 0.5in;
+      --margin-left: 0.25in;
+      --content-width: calc(var(--page-width) - var(--margin-right) - var(--margin-left));
+      --root-font-size: 12pt;
+      --sidebar-width: 15rem;
+      --sidebar-background-color: #f2f2f2;
+      --sidebar-background-width: calc(var(--margin-right) + var(--sidebar-width));
+      --main-width: calc(var(--content-width) - var(--sidebar-width));
+      --decorator-horizontal-margin: 0.2in;
+      --sidebar-horizontal-padding: 0.2in;
+
+      --decorator-outer-offset-top: 10px;
+      --decorator-outer-offset-left: -5.5px;
+      --decorator-border-width: 1px;
+      --decorator-outer-dim: 9px;
+      --decorator-border: 1px solid #ccc;
+
+      --row-blocks-padding-top: 0.45rem;
+      --date-block-width: 0.72in;
+
+      --main-blocks-title-icon-offset-left: calc(-17pt - 0.25 * var(--root-font-size));
+
+      --viewer-background-color: #dcdcdc;
+      --viewer-pages-spacing: 12px;
+      --viewer-shadow-color: #313131;
+    }
+
+    html {
+      font-size: var(--root-font-size);
+    }
+
+    body {
+      margin: 0;
+      font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 300;
+      line-height: 1.3;
+      color: #444;
+      hyphens: auto;
+      background-color: var(--viewer-background-color);
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: #000;
+    }
+
+    h1, h2 {
+      text-transform: uppercase;
+    }
+
+    li {
+      list-style-type: none;
+    }
+
+    a {
+      text-decoration: none;
+      color: #2b5b84;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    .icon {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      vertical-align: -0.125em;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* Screen-only toolbar above the pages */
+    .resume-toolbar {
+      max-width: var(--page-width);
+      margin: 10px auto 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.72rem;
+      font-weight: 400;
+    }
+
+    .resume-toolbar a,
+    .resume-toolbar button {
+      appearance: none;
+      border: 1px solid #b5b5b5;
+      background: rgba(255, 255, 255, 0.92);
+      color: #333;
+      padding: 5px 11px;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      text-decoration: none;
+    }
+
+    .resume-toolbar a:hover,
+    .resume-toolbar button:hover {
+      background: #fff;
+      border-color: #888;
+      color: #000;
+      text-decoration: none;
+    }
+
+    /* Paged.js-style sheet container */
+    .pagedjs_pages {
+      max-width: var(--page-width);
+      margin: 0 auto;
+      padding: var(--viewer-pages-spacing) 0 calc(var(--viewer-pages-spacing) * 2) 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--viewer-pages-spacing);
+    }
+
+    .pagedjs_page {
+      position: relative;
+      width: var(--page-width);
+      height: var(--page-height);
+      padding: var(--margin-top) var(--margin-right) var(--margin-bottom) var(--margin-left);
+      background: linear-gradient(
+        to left,
+        var(--sidebar-background-color),
+        var(--sidebar-background-color) var(--sidebar-background-width),
+        #ffffff var(--sidebar-background-width)
+      );
+      box-shadow: 0 0 calc(0.66667 * var(--viewer-pages-spacing)) var(--viewer-shadow-color);
+      display: flex;
+      flex-direction: row;
+      align-items: stretch;
+      overflow: hidden;
+    }
+
+    /* Main column */
+    .main {
+      width: var(--main-width);
+      padding: 0 0.25in 0 0.25in;
+      font-size: 0.7rem;
+      flex: 0 0 var(--main-width);
+    }
+
+    /* Sidebar column */
+    .aside {
+      width: var(--sidebar-width);
+      flex: 0 0 var(--sidebar-width);
+      padding: 0.42in var(--sidebar-horizontal-padding) 0.05in var(--sidebar-horizontal-padding);
+      font-size: 0.78rem;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .aside--continuation {
+      padding-top: 0.1in;
+    }
+
+    /* Title block */
+    .title-block {
+      position: relative;
+      left: 0.55in;
+      margin: 0 0.55in 0.2in 0;
+      line-height: 1.25;
+    }
+
+    .title-block h1 {
+      font-weight: 300;
+      font-size: 1.75rem;
+      line-height: 1.35;
+      letter-spacing: 0.02em;
+    }
+
+    .title-block h3 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: #222;
+    }
+
+    .title-block p {
+      margin: 0;
+      line-height: 1.38;
+    }
+
+    /* Categorial blocks */
+    .main-block {
+      margin-top: 0.1in;
+    }
+
+    .main-block:first-child {
+      margin-top: 0;
+    }
+
+    .main h2 {
+      position: relative;
+      top: var(--row-blocks-padding-top);
+      left: calc(var(--date-block-width) + var(--decorator-horizontal-margin));
+      font-weight: 400;
+      font-size: 1.05rem;
+      color: #555;
+      width: calc(100% - var(--date-block-width) - var(--decorator-horizontal-margin));
+    }
+
+    .main h2 > .icon {
+      position: absolute;
+      left: var(--main-blocks-title-icon-offset-left);
+      top: 2pt;
+      width: 1.05em;
+      height: 1.05em;
+      z-index: 1;
+      color: #444;
+    }
+
+    .main h2::after {
+      height: calc(var(--row-blocks-padding-top) * 2);
+      position: relative;
+      top: calc(-1 * var(--row-blocks-padding-top));
+      left: calc(-1 * var(--decorator-horizontal-margin));
+      display: block;
+      border-left: var(--decorator-border);
+      z-index: 0;
+      line-height: 0;
+      font-size: 0;
+      content: ' ';
+    }
+
+    /* Row blocks (date - decorator - details) */
+    .blocks {
+      display: flex;
+      flex-flow: row nowrap;
+      break-inside: avoid;
+    }
+
+    .blocks > div {
+      padding-top: var(--row-blocks-padding-top);
+    }
+
+    .date {
+      flex: 0 0 var(--date-block-width);
+      padding-top: calc(var(--row-blocks-padding-top) + 0.18rem) !important;
+      padding-right: var(--decorator-horizontal-margin);
+      font-size: 0.67rem;
+      text-align: right;
+      line-height: 1.05;
+      max-width: var(--date-block-width);
+      color: #555;
+    }
+
+    .date span {
+      display: block;
+      text-align: center;
+    }
+
+    .date span:nth-child(2)::before {
+      position: relative;
+      top: 0.08rem;
+      right: 0;
+      display: block;
+      height: 0.85rem;
+      content: '|';
+      color: #888;
+    }
+
+    .decorator {
+      flex: 0 0 0;
+      position: relative;
+      width: 2pt;
+      min-height: 100%;
+      border-left: var(--decorator-border);
+    }
+
+    .decorator::before {
+      position: absolute;
+      top: var(--decorator-outer-offset-top);
+      left: var(--decorator-outer-offset-left);
+      content: ' ';
+      display: block;
+      width: var(--decorator-outer-dim);
+      height: var(--decorator-outer-dim);
+      border-radius: calc(var(--decorator-outer-dim) / 2);
+      background-color: #fff;
+    }
+
+    .decorator::after {
+      position: absolute;
+      top: calc(var(--decorator-outer-offset-top) + var(--decorator-border-width));
+      left: calc(var(--decorator-outer-offset-left) + var(--decorator-border-width));
+      content: ' ';
+      display: block;
+      width: calc(var(--decorator-outer-dim) - (var(--decorator-border-width) * 2));
+      height: calc(var(--decorator-outer-dim) - (var(--decorator-border-width) * 2));
+      border-radius: calc((var(--decorator-outer-dim) - (var(--decorator-border-width) * 2)) / 2);
+      background-color: #555;
+    }
+
+    .blocks:last-child .decorator {
+      margin-bottom: 0.16in;
+    }
+
+    /* Details column */
+    .details {
+      flex: 1 0 0;
+      padding-left: var(--decorator-horizontal-margin);
+      padding-top: calc(var(--row-blocks-padding-top) - 0.05rem) !important;
+      min-width: 0;
+    }
+
+    .details header {
+      color: #000;
+    }
+
+    .details h3 {
+      font-size: 0.77rem;
+      font-weight: 600;
+      line-height: 1.24;
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-top: 0.08rem;
+    }
+
+    .details .place {
+      font-size: 0.71rem;
+      color: #333;
+      line-height: 1.25;
+    }
+
+    .details .location {
+      font-size: 0.67rem;
+      color: #555;
+      white-space: nowrap;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .details .location .icon {
+      width: 0.85em;
+      height: 0.85em;
+      color: #666;
+    }
+
+    .details .body {
+      margin: 0.09in 0 0.06in 0;
+    }
+
+    .details .body:empty {
+      margin: 0;
+    }
+
+    .main-block:not(.concise) .blocks:last-child .details .body {
+      margin-bottom: 0;
+    }
+
+    .main-block.concise .details .body {
+      margin: 0;
+      padding: 0.03in 0 0.04in 0;
+    }
+
+    .main-block.concise .blocks > div {
+      padding-top: 0.26rem;
+    }
+
+    .main-block.concise .date {
+      padding-top: calc(0.26rem + 0.14rem) !important;
+    }
+
+    .main-block.concise .details {
+      padding-top: calc(0.26rem - 0.05rem) !important;
+    }
+
+    .main-block.concise .decorator::before {
+      top: 6px;
+    }
+
+    .main-block.concise .decorator::after {
+      top: 7px;
+    }
+
+    .main-block.concise .blocks:last-child .decorator {
+      margin-bottom: 0.08in;
+    }
+
+    .details .body p {
+      margin: 0 0 0.04in 0;
+    }
+
+    .details .body p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Lists inside main */
+    .main ul {
+      padding-left: 0.09in;
+      margin: 0.04in 0;
+    }
+
+    .main ul ul {
+      padding-left: 0.14in;
+      margin: 0.025in 0;
+    }
+
+    .main li {
+      margin: 0 0 0.03in 0;
+      line-height: 1.3;
+    }
+
+    .main li::before {
+      position: relative;
+      margin-left: -4.5pt;
+      content: '• ';
+      color: #555;
+    }
+
+    /* Sidebar sections */
+    .aside h2 {
+      font-weight: 400;
+      font-size: 1.05rem;
+      color: #333;
+      margin-bottom: 0.06in;
+    }
+
+    .aside .sidebar-section {
+      margin-top: 0.38in;
+    }
+
+    .aside .sidebar-section:first-child {
+      margin-top: 0;
+    }
+
+    .contact ul {
+      margin: 0.05in 0 0 0;
+      padding-left: 0;
+      font-weight: 400;
+      line-height: 1.7;
+      font-size: 0.72rem;
+    }
+
+    .contact li {
+      display: flex;
+      align-items: center;
+      gap: 0.42rem;
+      word-break: break-word;
+    }
+
+    .contact li > .icon {
+      width: 0.95rem;
+      height: 0.95rem;
+      color: #444;
+    }
+
+    .skills {
+      line-height: 1.44;
+      font-size: 0.73rem;
+    }
+
+    .skills ul {
+      margin: 0.05in 0 0.1in 0;
+      padding: 0;
+    }
+
+    .skills li {
+      margin-bottom: 0.12in;
+    }
+
+    .skills li strong {
+      display: block;
+      font-weight: 600;
+      color: #222;
+      margin-bottom: 0.02in;
+    }
+
+    .disclaimer {
+      margin-top: auto;
+      padding-top: 0.2in;
+      font-size: 0.7rem;
+      font-style: italic;
+      line-height: 1.25;
+      text-align: right;
+      color: #777;
+    }
+
+    .disclaimer p {
+      margin: 0 0 0.05in 0;
+    }
+
+    .disclaimer p:last-child {
+      margin-bottom: 0;
+    }
+
+    .disclaimer code {
+      color: #666;
+      font-family: "Source Code Pro", monospace;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 0.68rem;
+    }
+
+    /* Print rules */
+    @media print {
+      body {
+        background: #fff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .resume-toolbar {
+        display: none !important;
+      }
+
+      .pagedjs_pages {
+        padding: 0;
+        gap: 0;
+        max-width: none;
+      }
+
+      .pagedjs_page {
+        box-shadow: none;
+        margin: 0;
+        width: 8.5in;
+        height: 11in;
+        page-break-after: always;
+        break-after: page;
+      }
+
+      .pagedjs_page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      a {
+        color: #2b5b84;
+      }
+    }
+
+    /* Responsive mobile fallback */
+    @media screen and (max-width: 8.6in) {
+      body {
+        background: #fff;
+      }
+
+      .resume-toolbar {
+        margin: 0;
+        max-width: 100%;
+        padding: 10px 14px;
+        background: #f2f2f2;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .pagedjs_pages {
+        padding: 0;
+        gap: 0;
+        max-width: 100%;
+      }
+
+      .pagedjs_page {
+        width: 100%;
+        height: auto;
+        padding: 20px 16px;
+        box-shadow: none;
+        background: #fff;
+        flex-direction: column;
+        overflow: visible;
+      }
+
+      .main,
+      .aside {
+        width: 100%;
+        flex: none;
+        padding: 0;
+      }
+
+      .aside {
+        background: var(--sidebar-background-color);
+        padding: 18px 16px;
+        margin-top: 20px;
+        border-radius: 4px;
+      }
+
+      .aside--continuation {
+        display: none;
+      }
+
+      .title-block {
+        left: 0;
+        margin: 0 0 18px 0;
+      }
+
+      .main h2 {
+        left: 0;
+        width: 100%;
+        padding-left: 24px;
+      }
+
+      .main h2 > .icon {
+        left: 0;
+      }
+
+      .main h2::after {
+        display: none;
+      }
+
+      .date {
+        flex: 0 0 64px;
+        max-width: 64px;
+        padding-right: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Inline SVG icon sprite (zero external font dependency) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-arrow-left" viewBox="0 0 448 512"><path d="M257.5 445.1l-22.2 22.2c-9.4 9.4-24.6 9.4-33.9 0L7 273c-9.4-9.4-9.4-24.6 0-33.9L201.4 44.7c9.4-9.4 24.6-9.4 33.9 0l22.2 22.2c9.5 9.5 9.3 25-.4 34.3L136.6 216H424c13.3 0 24 10.7 24 24v32c0 13.3-10.7 24-24 24H136.6l120.5 114.8c9.8 9.3 10 24.8.4 34.3z"/></symbol>
+    <symbol id="i-print" viewBox="0 0 512 512"><path d="M448 192V77.25c0-8.49-3.37-16.62-9.37-22.63L393.37 9.37c-6-6-14.14-9.37-22.63-9.37H96C78.33 0 64 14.33 64 32v160c-35.35 0-64 28.65-64 64v112c0 8.84 7.16 16 16 16h48v96c0 17.67 14.33 32 32 32h320c17.67 0 32-14.33 32-32v-96h48c8.84 0 16-7.16 16-16V256c0-35.35-28.65-64-64-64zm-64 256H128v-96h256v96zm0-224H128V64h192v48c0 8.84 7.16 16 16 16h48v96zm48 72c-13.25 0-24-10.75-24-24 0-13.26 10.75-24 24-24s24 10.74 24 24c0 13.25-10.75 24-24 24z"/></symbol>
+    <symbol id="i-envelope" viewBox="0 0 512 512"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 496 512"><path d="M336.5 160C322 70.7 287.8 8 248 8s-74 62.7-88.5 152h177zM152 256c0 22.2 1.2 43.5 3.3 64h185.3c2.1-20.5 3.3-41.8 3.3-64s-1.2-43.5-3.3-64H155.3c-2.1 20.5-3.3 41.8-3.3 64zm324.7-96c-28.6-67.9-86.5-120.4-158-141.6 24.4 33.8 41.2 84.7 50 141.6h108zM177.2 18.4C105.8 39.6 47.8 92.1 19.3 160h108c8.7-56.9 25.5-107.8 49.9-141.6zM487.4 192H372.7c2.1 21 3.3 42.5 3.3 64s-1.2 43-3.3 64h114.6c5.5-20.5 8.6-41.8 8.6-64s-3.1-43.5-8.5-64zM120 256c0-21.5 1.2-43 3.3-64H8.6C3.2 212.5 0 233.8 0 256s3.2 43.5 8.6 64h114.6c-2-21-3.2-42.5-3.2-64zm39.5 96c14.5 89.3 48.7 152 88.5 152s74-62.7 88.5-152h-177zm159.3 141.6c71.4-21.2 129.4-73.7 158-141.6h-108c-8.8 56.9-25.6 107.8-50 141.6zM19.3 352c28.6 67.9 86.5 120.4 158 141.6-24.4-33.8-41.2-84.7-50-141.6h-108z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol>
+    <symbol id="i-orcid" viewBox="0 0 512 512"><path d="M294.75 188.19h-45.92V342h47.47c67.62 0 83.12-51.34 83.12-76.91 0-41.64-26.54-76.9-84.67-76.9zM256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm-80.79 360.76h-29.84v-207.5h29.84zm-14.92-231.14a19.57 19.57 0 1 1 19.57-19.57 19.64 19.64 0 0 1-19.57 19.57zM300 369h-81V161.26h80.6c76.73 0 110.44 54.83 110.44 103.85C410 318.39 368.38 369 300 369z"/></symbol>
+    <symbol id="i-twitter" viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 640 512"><path d="M622.34 153.2L343.4 67.5c-15.2-4.67-31.6-4.67-46.79 0L17.66 153.2c-23.54 7.23-23.54 38.36 0 45.59l48.63 14.94c-10.67 13.19-17.23 29.28-17.88 46.9C38.78 266.15 32 276.11 32 288c0 10.78 5.68 19.85 13.86 25.65L20.33 428.53C18.11 438.52 25.71 448 35.94 448h56.11c10.24 0 17.84-9.48 15.62-19.47L82.14 313.65C90.32 307.85 96 298.78 96 288c0-11.57-6.47-21.25-15.66-26.87.76-15.02 8.44-28.3 20.69-36.72L296.6 284.5c9.06 2.78 26.44 6.25 46.79 0l278.95-85.7c23.55-7.24 23.55-38.36 0-45.6zM352.79 315.09c-28.53 8.76-52.84 3.92-65.59 0l-145.02-44.55L128 384c0 35.35 85.96 64 192 64s192-28.65 192-64l-14.18-113.47-145.03 44.56z"/></symbol>
+    <symbol id="i-suitcase" viewBox="0 0 512 512"><path d="M128 480h256V80c0-26.5-21.5-48-48-48H176c-26.5 0-48 21.5-48 48v400zm64-384h128v32H192V96zm320 80v256c0 26.5-21.5 48-48 48h-48V128h48c26.5 0 48 21.5 48 48zM96 480H48c-26.5 0-48-21.5-48-48V176c0-26.5 21.5-48 48-48h48v352z"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 576 512"><path d="M572.694 292.093L500.27 416.248A63.997 63.997 0 0 1 444.989 448H45.025c-18.523 0-30.064-20.093-20.731-36.093l72.424-124.155A64 64 0 0 1 152 256h399.964c18.523 0 30.064 20.093 20.73 36.093zM152 224h328v-48c0-26.51-21.49-48-48-48H272l-64-64H48C21.49 64 0 85.49 0 112v278.046l69.077-118.418C86.214 242.25 117.989 224 152 224z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 384 512"><path d="M224 136V0H24C10.7 0 0 10.7 0 24v464c0 13.3 10.7 24 24 24h336c13.3 0 24-10.7 24-24V160H248c-13.2 0-24-10.8-24-24zm160-14.1v6.1H256V0h6.1c6.4 0 12.5 2.5 17 7l97.9 98c4.5 4.5 7 10.6 7 16.9z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 384 512"><path d="M97.12 362.63c-8.69-8.69-4.16-6.24-25.12-11.85-9.51-2.55-17.87-7.45-25.43-13.32L1.2 448.7c-4.39 10.77 3.81 22.47 15.43 22.03l52.69-2.01L105.56 507c8 8.44 22.04 5.81 26.43-4.96l52.05-127.62c-10.84 6.04-22.87 9.58-35.31 9.58-19.5 0-37.82-7.59-51.61-21.37zM382.8 448.7l-45.37-111.24c-7.56 5.88-15.92 10.77-25.43 13.32-21.07 5.64-16.45 3.18-25.12 11.85-13.79 13.78-32.12 21.37-51.62 21.37-12.44 0-24.47-3.55-35.31-9.59L252 502.03c4.39 10.77 18.44 13.4 26.43 4.96l36.25-38.28 52.69 2.01c11.62.44 19.82-11.27 15.43-22.02zM263 340c15.28-15.55 17.03-14.21 38.79-20.14 13.89-3.79 24.75-14.84 28.47-28.98 7.48-28.4 5.54-24.97 25.95-45.75 10.17-10.35 14.14-25.44 10.42-39.58-7.47-28.38-7.48-24.42 0-52.83 3.72-14.14-.25-29.23-10.42-39.58-20.41-20.78-18.47-17.36-25.95-45.75-3.72-14.14-14.58-25.19-28.47-28.98-27.88-7.61-24.52-5.62-44.95-26.41-10.17-10.35-25-14.4-38.89-10.61-27.87 7.6-23.98 7.61-51.9 0-13.89-3.79-28.72.25-38.89 10.61-20.41 20.78-17.05 18.8-44.94 26.41-13.89 3.79-24.75 14.84-28.47 28.98-7.47 28.39-5.54 24.97-25.95 45.75-10.17 10.35-14.15 25.44-10.42 39.58 7.47 28.36 7.48 24.4 0 52.82-3.72 14.14.25 29.23 10.42 39.59 20.41 20.78 18.47 17.35 25.95 45.75 3.72 14.14 14.58 25.19 28.47 28.98C104.6 325.96 106.27 325 121 340c13.23 13.47 33.84 15.88 49.74 5.82a39.676 39.676 0 0 1 42.53 0c15.89 10.06 36.5 7.65 49.73-5.82zM97.66 175.96c0-53.03 42.24-96.02 94.34-96.02s94.34 42.99 94.34 96.02-42.24 96.02-94.34 96.02-94.34-42.99-94.34-96.02z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 384 512"><path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"/></symbol>
+  </svg>
+
+  <div class="resume-toolbar" aria-label="Resume actions">
+    <a href="/"><svg class="icon"><use href="#i-arrow-left"/></svg> inventcures.github.io</a>
+    <button type="button" onclick="window.print()"><svg class="icon"><use href="#i-print"/></svg> Print / Save PDF</button>
+  </div>
+
+  <div class="pagedjs_pages">
+
+    <!-- ==================== PAGE 1 ==================== -->
+    <section class="pagedjs_page" aria-label="Resume Page 1">
+      <div class="main">
+
+        <div class="title-block">
+          <h1>Ashish Makani</h1>
+          <h3>Research Engineer &mdash; ML &times; Medicine &amp; Drug Discovery</h3>
+          <p>Engineer and researcher (<strong>tp53</strong>) building machine learning systems at the intersection of oncology, clinical decision support, and computational protein design. Passionate about accelerating cancer therapeutics and making medical expertise more accessible.</p>
+        </div>
+
+        <!-- Education -->
+        <div class="main-block concise">
+          <h2><svg class="icon"><use href="#i-grad"/></svg>Education</h2>
+
+          <div class="blocks">
+            <div class="date">
+              <span>2008</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3>Purdue University</h3>
+                <div class="meta-row">
+                  <span class="place">M.S. in Computer Engineering</span>
+                  <span class="location"><svg class="icon"><use href="#i-pin"/></svg> West Lafayette, IN, USA</span>
+                </div>
+              </header>
+              <div class="body">
+                <p>Graduate Teaching Assistant for CS177 (Programming with Multimedia Objects).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>&nbsp;</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3>Undergraduate Degree in Engineering</h3>
+                <div class="meta-row">
+                  <span class="place">B.E. / B.Tech</span>
+                  <span class="location"><svg class="icon"><use href="#i-pin"/></svg> India</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Research & Professional Experience -->
+        <div class="main-block">
+          <h2><svg class="icon"><use href="#i-suitcase"/></svg>Research &amp; Experience</h2>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Present</span>
+              <span>2024</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3>Research Engineer (ML &amp; AI)</h3>
+                <div class="meta-row">
+                  <span class="place">Koita Centre for Digital Health (KCDH-A), Ashoka University</span>
+                  <span class="location"><svg class="icon"><use href="#i-pin"/></svg> Sonipat, India</span>
+                </div>
+              </header>
+              <div class="body">
+                <ul>
+                  <li>Leading research and engineering projects under <a href="https://en.wikipedia.org/wiki/Anurag_Agrawal_(medical_scientist)" target="_blank" rel="noopener">Dr. Anurag Agrawal</a> across oncology AI, clinical decision support, medical imaging, and computational biology.</li>
+                  <li>Co-investigator on a <strong>Grand Challenges India</strong> grant (Gates Foundation / BIRAC) building <em>Palli Sahayak</em>, an LLM + RAG palliative care clinical decision support tool with Max Healthcare &amp; Pallium India; running Phase 2 blinded physician evaluation across 4 Indian cancer centers.</li>
+                  <li>Supervising undergraduate and graduate research interns across clinical AI, medical imaging, drug discovery, and protein design.</li>
+                  <li><strong>Selected Systems Built</strong>:
+                    <ul>
+                      <li><a href="/onco-seg/">Onco-Seg</a>: Multi-modal SAM3 LoRA fine-tuning for tumor &amp; organ segmentation across 8 imaging modalities (98K+ cases, 35 datasets).</li>
+                      <li><a href="/ai-powered-virtual-mtb/">Virtual Tumor Board</a>: 7-specialist multi-agent oncology deliberation grounded in 256 NCCN/ESMO/ASTRO guidelines with Indian clinical context.</li>
+                      <li><a href="/onco-shikshak/">Onco-Shikshak</a> &amp; <a href="/medabhyaas/">Med Abhyaas</a>: Adaptive oncology education and clinical reasoning workbenches designed to prevent AI-induced never-skilling.</li>
+                      <li><a href="/cardio-sahayak/">Cardio-Sahayak India</a>: Dual LLM/VLM (MedGemma-27B + MedSigLIP) for South Asian cardiology and 12-lead ECG interpretation.</li>
+                      <li><a href="/harness_for_rfantibody/">rfab-harness</a>: Multi-GPU orchestration and automated filtering for 3-stage RFAntibody de novo VHH nanobody design across 21 cancer &amp; rare disease targets.</li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Fall 2024</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3>Co-Instructor, Bioinformatics Bootcamp</h3>
+                <div class="meta-row">
+                  <span class="place">Department of Biology, Ashoka University</span>
+                  <span class="location"><svg class="icon"><use href="#i-pin"/></svg> Sonipat, India</span>
+                </div>
+              </header>
+              <div class="body">
+                <ul>
+                  <li>Co-conceptualized and taught an intensive computational bootcamp for incoming M.Sc. Biology graduate students with Prof. Sudipta Tung.</li>
+                  <li>Designed and delivered modules on Python, Git, reproducible research, DNA sequencing analysis, and bulk/single-cell RNA-seq workflows.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Spring 2008</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3>Teaching Assistant (CS177)</h3>
+                <div class="meta-row">
+                  <span class="place">Purdue University</span>
+                  <span class="location"><svg class="icon"><use href="#i-pin"/></svg> West Lafayette, IN, USA</span>
+                </div>
+              </header>
+              <div class="body">
+                <ul>
+                  <li>Taught programming and computer science fundamentals (JavaScript) to non-CS undergraduates in the School of Science; designed and graded assignments and exams.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Page 1 Sidebar -->
+      <aside class="aside" aria-label="Contact and Skills">
+        <div class="sidebar-section contact">
+          <h2>Contact Info</h2>
+          <ul>
+            <li><svg class="icon"><use href="#i-envelope"/></svg> <a href="mailto:ashish.makani@ashoka.edu.in">ashish.makani@ashoka.edu.in</a></li>
+            <li><svg class="icon"><use href="#i-github"/></svg> <a href="https://github.com/inventcures" target="_blank" rel="noopener">github.com/inventcures</a></li>
+            <li><svg class="icon"><use href="#i-globe"/></svg> <a href="https://inventcures.github.io" target="_blank" rel="noopener">inventcures.github.io</a></li>
+            <li><svg class="icon"><use href="#i-linkedin"/></svg> <a href="https://linkedin.com/in/tp53" target="_blank" rel="noopener">linkedin.com/in/tp53</a></li>
+            <li><svg class="icon"><use href="#i-orcid"/></svg> <a href="https://orcid.org/0009-0002-1810-2526" target="_blank" rel="noopener">0009-0002-1810-2526</a></li>
+            <li><svg class="icon"><use href="#i-twitter"/></svg> <a href="https://x.com/inventcures" target="_blank" rel="noopener">@inventcures</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-section skills">
+          <h2>Skills</h2>
+          <ul>
+            <li>
+              <strong>ML &amp; AI Systems</strong>
+              LLMs, Multi-Agent Systems, RAG, Vision-Language Models, Parameter-Efficient Fine-Tuning (LoRA), AI Evaluations &amp; Benchmarking, Formal Verification (Lean 4).
+            </li>
+            <li>
+              <strong>Medicine &amp; Computational Biology</strong>
+              Medical Image Segmentation (SAM3, CT/MRI/Pathology), Clinical Decision Support, De Novo Antibody &amp; Protein Design (RFdiffusion, ProteinMPNN, RF2, Boltz-2, ESM-2/ESMFold2), Oncology Genomics &amp; Clinical Trials.
+            </li>
+            <li>
+              <strong>Engineering &amp; Tools</strong>
+              Python, PyTorch, FastAPI, JavaScript/TypeScript, Docker, Multi-GPU Orchestration (RunPod), FAISS, Weights &amp; Biases, Git, Railway, Vercel.
+            </li>
+          </ul>
+        </div>
+
+        <div class="disclaimer">
+          <p>Made in HTML &amp; CSS in the style of <code>pagedown</code>.</p>
+          <p>Last updated on 2026-12-01.</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ==================== PAGE 2 ==================== -->
+    <section class="pagedjs_page" aria-label="Resume Page 2">
+      <div class="main">
+
+        <!-- Selected Open-Source & Research Projects -->
+        <div class="main-block">
+          <h2><svg class="icon"><use href="#i-folder"/></svg>Selected Projects</h2>
+
+          <div class="blocks">
+            <div class="date">
+              <span>2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/onco-hypothesis/">Onco-TTT</a> &amp; <a href="/onco-signal/">OncoSignal</a></h3>
+                <div class="meta-row">
+                  <span class="place">Cancer Hypothesis Generation &amp; Open Oncology Intelligence</span>
+                </div>
+              </header>
+              <div class="body">
+                <ul>
+                  <li><em>Onco-TTT</em>: zero-shot biomedical NER (GLiNER2), knowledge graph synthesis, and 6-dimensional validation (DepMap, cBioPortal, GTEx, ClinicalTrials.gov); <em>OncoSignal</em>: live trial intelligence &amp; 2026 ESMO/ASCO/AACR/ASH/SITC abstracts.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/lean-bio/">Lean-Bio</a></h3>
+                <div class="meta-row">
+                  <span class="place">Formal Verification for Biochemical Kinetic Models</span>
+                </div>
+              </header>
+              <div class="body">
+                <ul>
+                  <li>Biochemical modelling language compiling mass-action ODEs into Lean 4 / Mathlib theorems, kernel-checked in CI with zero <code>sorry</code> and explicit evidence-graded claims.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/health-bench-viz/">HealthBench Explorer</a> &amp; <a href="/medical-llm-council/">Medical LLM Council</a></h3>
+                <div class="meta-row">
+                  <span class="place">Clinical AI Evaluation &amp; Safety-First Multi-LLM Consensus</span>
+                </div>
+              </header>
+              <div class="body">
+                <ul>
+                  <li>In-browser hybrid BM25 + semantic explorer and rubric grader for 482 HealthBench conversations across 25 specialties; multi-LLM peer-review system with Danger Calls and safety-first merging for clinical &amp; oncology cases.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>2025</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/proposal_for_devovo_ab-design_benchmark/">DADB-v1.0</a> &amp; <a href="/flab_dataset_analyses/">FLAb Developability Analysis</a></h3>
+                <div class="meta-row">
+                  <span class="place">De Novo Antibody Benchmarking &amp; Immunogenicity</span>
+                </div>
+              </header>
+              <div class="body">
+                <ul>
+                  <li>Therapeutic decathlon benchmark across binding, structure, developability, and human immunogenicity; analysis of 160 FLAb datasets showing training-data bias in emergent developability.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Preprints, Publications & Talks -->
+        <div class="main-block concise">
+          <h2><svg class="icon"><use href="#i-file"/></svg>Preprints &amp; Talks</h2>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Jun 2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/de-novo-binder-design_rfantibody-vs-biohub-esmfold2/">RFantibody vs Biohub ESMFold2: A Neutral-Oracle Face-off</a></h3>
+                <div class="meta-row">
+                  <span class="place">Preprint v1 &mdash; Boltz-2 neutral-oracle evaluation across 14 antigens</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/onco-seg/">Onco-Seg: Adapting SAM3 for Medical Image Segmentation</a></h3>
+                <div class="meta-row">
+                  <span class="place">Makani, A., Agrawal, A., &amp; Agrawal, A. &mdash; Preprint</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/onco-shikshak/">Onco-Shikshak: AI-Augmented Adaptive Oncology Education</a></h3>
+                <div class="meta-row">
+                  <span class="place">Makani, A. &mdash; medRxiv Preprint</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/cardio-sahayak/">Cardio-Sahayak India: Multimodal Foundation Model for South Asian Cardiology</a></h3>
+                <div class="meta-row">
+                  <span class="place">Makani, A. &mdash; Preprint</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Feb 2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/dogfooding_rfab-harness_on-challenging-cancer-targets/">Dogfooding rfab-harness on 10 Challenging Cancer Targets</a></h3>
+                <div class="meta-row">
+                  <span class="place">Preprint v3 &mdash; 4,085 VHH designs across MPNST, DIPG, GBM &amp; PDAC</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Aug 2025</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/talks/2025-08-28__ai-agents-in-medicine">Applications of AI Agents in Medicine and Healthcare</a></h3>
+                <div class="meta-row">
+                  <span class="place">Invited CME Talk, University of Health Sciences</span>
+                  <span class="location"><svg class="icon"><use href="#i-pin"/></svg> Rohtak, India</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Sep 2024</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3><a href="/talks/2024-icga-53-palliative-ccare-llms">Trusted Healthcare Advice Using LLMs &amp; RAG in Palliative Care</a></h3>
+                <div class="meta-row">
+                  <span class="place">ICGA 2024 Meeting, National Institute of Immunology</span>
+                  <span class="location"><svg class="icon"><use href="#i-pin"/></svg> New Delhi, India</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grants & Recognition -->
+        <div class="main-block concise">
+          <h2><svg class="icon"><use href="#i-award"/></svg>Grants &amp; Recognition</h2>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Feb 2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3>India AI Impact Summit Keynote Mention</h3>
+                <div class="meta-row">
+                  <span class="place">Onco-Seg &amp; Ashoka University cited by Alexandr Wang (Meta Superintelligence Labs)</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Feb 2026</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3>Times of India &mdash; AI for Social Impact</h3>
+                <div class="meta-row">
+                  <span class="place">Featured in Times Techies for the AI-Powered Virtual Tumor Board</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+
+          <div class="blocks">
+            <div class="date">
+              <span>Nov 2024</span>
+            </div>
+            <div class="decorator"></div>
+            <div class="details">
+              <header>
+                <h3>Grand Challenges India Award</h3>
+                <div class="meta-row">
+                  <span class="place">Bill &amp; Melinda Gates Foundation / BIRAC &mdash; Co-investigator (PI: Dr. Anurag Agrawal)</span>
+                </div>
+              </header>
+              <div class="body"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Page 2 Sidebar -->
+      <aside class="aside aside--continuation" aria-label="Research Focus">
+        <div class="sidebar-section skills">
+          <h2>Research Focus</h2>
+          <ul>
+            <li>
+              <strong>Clinical AI &amp; Oncology</strong>
+              Multi-agent clinical decision support, medical imaging foundation models, palliative care RAG, and clinical reasoning evaluation.
+            </li>
+            <li>
+              <strong>Therapeutic Design</strong>
+              De novo antibody &amp; nanobody generation, neutral-oracle benchmarking, developability &amp; immunogenicity modeling.
+            </li>
+            <li>
+              <strong>Scientific Verification</strong>
+              Formal methods for biology, evidence-graded scientific claims, and reproducible open-source tooling.
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+  </div>
+
+</body>
+</html>

@@ -1,27 +1,32 @@
 {
-  "updated": "2026-11-27T10:59:10Z",
+  "updated": "2026-12-01T19:31:26Z",
   "since": "2026-11-04",
-  "total_visitors": 552,
+  "total_visitors": 621,
   "countries": [
     {
       "code": "IN",
       "name": "India",
-      "count": 327
+      "count": 359
     },
     {
       "code": "US",
       "name": "United States",
-      "count": 127
+      "count": 146
     },
     {
       "code": "GB",
       "name": "United Kingdom",
-      "count": 20
+      "count": 22
     },
     {
       "code": "QA",
       "name": "Qatar",
       "count": 12
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "count": 10
     },
     {
       "code": "CH",
@@ -31,7 +36,17 @@
     {
       "code": "JP",
       "name": "Japan",
-      "count": 7
+      "count": 8
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "count": 5
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "count": 4
     },
     {
       "code": "DE",
@@ -44,18 +59,8 @@
       "count": 4
     },
     {
-      "code": "ES",
-      "name": "Spain",
-      "count": 4
-    },
-    {
       "code": "AR",
       "name": "Argentina",
-      "count": 3
-    },
-    {
-      "code": "AU",
-      "name": "Australia",
       "count": 3
     },
     {
@@ -66,6 +71,11 @@
     {
       "code": "IL",
       "name": "Israel",
+      "count": 3
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
       "count": 3
     },
     {
@@ -89,8 +99,8 @@
       "count": 2
     },
     {
-      "code": "KR",
-      "name": "South Korea",
+      "code": "SE",
+      "name": "Sweden",
       "count": 2
     },
     {
@@ -129,6 +139,11 @@
       "count": 1
     },
     {
+      "code": "IE",
+      "name": "Ireland",
+      "count": 1
+    },
+    {
       "code": "MY",
       "name": "Malaysia",
       "count": 1
@@ -146,11 +161,6 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "count": 1
-    },
-    {
-      "code": "SE",
-      "name": "Sweden",
       "count": 1
     },
     {

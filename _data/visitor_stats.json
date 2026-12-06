@@ -1,17 +1,22 @@
 {
-  "updated": "2026-12-01T19:31:26Z",
+  "updated": "2026-12-06T10:32:07Z",
   "since": "2026-11-04",
-  "total_visitors": 621,
+  "total_visitors": 691,
   "countries": [
     {
       "code": "IN",
       "name": "India",
-      "count": 359
+      "count": 373
     },
     {
       "code": "US",
       "name": "United States",
-      "count": 146
+      "count": 169
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "count": 27
     },
     {
       "code": "GB",
@@ -24,8 +29,8 @@
       "count": 12
     },
     {
-      "code": "TH",
-      "name": "Thailand",
+      "code": "JP",
+      "name": "Japan",
       "count": 10
     },
     {
@@ -34,9 +39,14 @@
       "count": 9
     },
     {
-      "code": "JP",
-      "name": "Japan",
-      "count": 8
+      "code": "AU",
+      "name": "Australia",
+      "count": 6
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "count": 5
     },
     {
       "code": "ES",
@@ -44,13 +54,13 @@
       "count": 5
     },
     {
-      "code": "AU",
-      "name": "Australia",
+      "code": "DE",
+      "name": "Germany",
       "count": 4
     },
     {
-      "code": "DE",
-      "name": "Germany",
+      "code": "NL",
+      "name": "Netherlands",
       "count": 4
     },
     {
@@ -59,8 +69,18 @@
       "count": 4
     },
     {
+      "code": "SG",
+      "name": "Singapore",
+      "count": 4
+    },
+    {
       "code": "AR",
       "name": "Argentina",
+      "count": 3
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
       "count": 3
     },
     {
@@ -74,18 +94,13 @@
       "count": 3
     },
     {
-      "code": "KR",
-      "name": "South Korea",
-      "count": 3
-    },
-    {
       "code": "BR",
       "name": "Brazil",
       "count": 2
     },
     {
-      "code": "CA",
-      "name": "Canada",
+      "code": "CN",
+      "name": "China",
       "count": 2
     },
     {
@@ -94,13 +109,18 @@
       "count": 2
     },
     {
-      "code": "NL",
-      "name": "Netherlands",
+      "code": "HK",
+      "name": "Hong Kong",
       "count": 2
     },
     {
       "code": "SE",
       "name": "Sweden",
+      "count": 2
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
       "count": 2
     },
     {
@@ -124,13 +144,8 @@
       "count": 1
     },
     {
-      "code": "CN",
-      "name": "China",
-      "count": 1
-    },
-    {
-      "code": "HK",
-      "name": "Hong Kong",
+      "code": "EC",
+      "name": "Ecuador",
       "count": 1
     },
     {
@@ -156,16 +171,6 @@
     {
       "code": "PK",
       "name": "Pakistan",
-      "count": 1
-    },
-    {
-      "code": "SG",
-      "name": "Singapore",
-      "count": 1
-    },
-    {
-      "code": "TW",
-      "name": "Taiwan",
       "count": 1
     }
   ]

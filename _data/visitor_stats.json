@@ -1,17 +1,22 @@
 {
-  "updated": "2026-12-06T10:32:07Z",
+  "updated": "2026-12-12T17:00:01Z",
   "since": "2026-11-04",
-  "total_visitors": 691,
+  "total_visitors": 772,
   "countries": [
     {
       "code": "IN",
       "name": "India",
-      "count": 373
+      "count": 384
     },
     {
       "code": "US",
       "name": "United States",
-      "count": 169
+      "count": 193
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "count": 33
     },
     {
       "code": "TH",
@@ -21,7 +26,12 @@
     {
       "code": "GB",
       "name": "United Kingdom",
-      "count": 22
+      "count": 24
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "count": 13
     },
     {
       "code": "QA",
@@ -29,19 +39,19 @@
       "count": 12
     },
     {
-      "code": "JP",
-      "name": "Japan",
-      "count": 10
-    },
-    {
       "code": "CH",
       "name": "Switzerland",
       "count": 9
     },
     {
-      "code": "AU",
-      "name": "Australia",
-      "count": 6
+      "code": "SG",
+      "name": "Singapore",
+      "count": 8
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "count": 5
     },
     {
       "code": "KR",
@@ -54,8 +64,8 @@
       "count": 5
     },
     {
-      "code": "DE",
-      "name": "Germany",
+      "code": "CA",
+      "name": "Canada",
       "count": 4
     },
     {
@@ -69,18 +79,8 @@
       "count": 4
     },
     {
-      "code": "SG",
-      "name": "Singapore",
-      "count": 4
-    },
-    {
       "code": "AR",
       "name": "Argentina",
-      "count": 3
-    },
-    {
-      "code": "CA",
-      "name": "Canada",
       "count": 3
     },
     {
@@ -89,8 +89,18 @@
       "count": 3
     },
     {
+      "code": "HK",
+      "name": "Hong Kong",
+      "count": 3
+    },
+    {
       "code": "IL",
       "name": "Israel",
+      "count": 3
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
       "count": 3
     },
     {
@@ -104,18 +114,23 @@
       "count": 2
     },
     {
+      "code": "CZ",
+      "name": "Czechia",
+      "count": 2
+    },
+    {
       "code": "DK",
       "name": "Denmark",
       "count": 2
     },
     {
-      "code": "HK",
-      "name": "Hong Kong",
+      "code": "FR",
+      "name": "France",
       "count": 2
     },
     {
-      "code": "SE",
-      "name": "Sweden",
+      "code": "IE",
+      "name": "Ireland",
       "count": 2
     },
     {
@@ -154,11 +169,6 @@
       "count": 1
     },
     {
-      "code": "IE",
-      "name": "Ireland",
-      "count": 1
-    },
-    {
       "code": "MY",
       "name": "Malaysia",
       "count": 1
@@ -171,6 +181,11 @@
     {
       "code": "PK",
       "name": "Pakistan",
+      "count": 1
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
       "count": 1
     }
   ]

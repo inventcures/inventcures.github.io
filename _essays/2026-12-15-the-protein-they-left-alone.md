@@ -75,7 +75,7 @@ The next trial[^ref17] would have made for a much longer meeting.
 
 ## You have a vote
 
-[Watch the 90-second animation with narration and captions](https://youtu.be/jevQRIVd__s).
+[Watch the extended film on how venetoclax was made, with narration and captions](https://youtu.be/PZsS2qBpz7Y).
 
 In a parallel trial called VIALE-C[^ref17], the partner was low-dose cytarabine. Again, patients got either venetoclax or a placebo on top.
 

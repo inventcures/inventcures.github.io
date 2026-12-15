@@ -69,6 +69,16 @@ That changes two things at once. If more people go into remission, how much of t
 
 AbbVie and Genentech funded a trial called VIALE-A[^ref16]. All 431 patients got a drug called azacitidine. A random draw determined who also got venetoclax and who got a placebo. Median survival was 14.7 months with venetoclax and 9.6 months with placebo. There was a price. Fever with a dangerously low count of infection-fighting white cells occurred in 42% of patients on the combination and 19% of those in the other group.
 
+So why does AML still turn up on Robert Plenge's list of underdeveloped diseases[^ref31]?
+
+In his December 2026 draft, Plenge asks how much harm a disease does and how often the available treatments fall short. He considers sales separately. A small market might mean that a cheap medicine already works beautifully. The sales figures alone can't tell you which patients still need help.
+
+Look at row 10. Beside AML, Plenge has written menin and KMT2A. I had spent all this time reading about BCL-2.
+
+Consider two people. One has just been diagnosed and can't tolerate intensive chemotherapy. VIALE-A tells us something about adding venetoclax to azacitidine for that person. The other has relapsed, and a test shows that a piece of a chromosome involving the KMT2A gene has changed places. That finding matters because the FDA approved a menin inhibitor called revumenib[^ref32] for people aged one year and older with relapsed or refractory acute leukaemia and that genetic change.
+
+Both patients could have AML. One trial can change what doctors offer the first patient and leave the second patient's problem untouched. Even for the first patient, the choice of partner matters.
+
 Would venetoclax also help someone taking a different drug?
 
 The next trial[^ref17] would have made for a much longer meeting.
@@ -194,3 +204,7 @@ I'm glad somebody thought to keep both.
 [^ref29]: <https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-003212-11/ES>
 
 [^ref30]: <https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s032lblCorrected.pdf#page=30>
+
+[^ref31]: <https://plengegen.com/wp-content/uploads/Underdeveloped_Disease_Areas_vFINAL-2.pdf#page=13>
+
+[^ref32]: <https://www.fda.gov/drugs/cancer-approvals/fda-approves-revumenib-relapsed-or-refractory-acute-leukemia-kmt2a-translocation>

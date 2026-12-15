@@ -41,6 +41,10 @@ To work out the shape of a protein, scientists can pack many copies of it into a
 
 A piece of that neighbouring protein poked into a pocket on BCL-2. It made contact with a particular amino acid, one of the building blocks of a protein. At the equivalent spot on BCL-XL, the side chain of the amino acid is one carbon longer.
 
+The orange circle marks the extra carbon in the protein.
+
+![BCL-XL has one extra carbon in the side chain of glutamate 96 compared with aspartate 103 in BCL-2. This difference helped chemists favour BCL-2.](https://inventcures.github.io/files/venetoclax/selectivity.png)
+
 The neighbour had shown the chemists where the two proteins differed and how a molecule might take advantage of the difference. They spent the next two months trying to copy the contact. That got them a prototype.
 
 I like that you can look at the patent[^ref8] and the discovery paper[^ref9] and get two quite different accounts of what the team made. The patent lays out a family of compounds in formidable chemical detail. The paper puts the fate of a platelet right in the title.
@@ -69,6 +73,10 @@ That changes two things at once. If more people go into remission, how much of t
 
 AbbVie and Genentech funded a trial called VIALE-A[^ref16]. All 431 patients got a drug called azacitidine. A random draw determined who also got venetoclax and who got a placebo. Median survival was 14.7 months with venetoclax and 9.6 months with placebo. There was a price. Fever with a dangerously low count of infection-fighting white cells occurred in 42% of patients on the combination and 19% of those in the other group.
 
+The medical term for that complication is febrile neutropenia.
+
+![In VIALE-A, median survival was 14.7 months with venetoclax and 9.6 with placebo. Fever with low neutrophils affected 42% and 19%, respectively.](https://inventcures.github.io/files/venetoclax/viale-a.png)
+
 So why does AML still turn up on Robert Plenge's list of underdeveloped diseases[^ref31]?
 
 In his December 2026 draft, Plenge asks how much harm a disease does and how often the available treatments fall short. He considers sales separately. A small market might mean that a cheap medicine already works beautifully. The sales figures alone can't tell you which patients still need help.
@@ -91,9 +99,19 @@ In a parallel trial called VIALE-C[^ref17], the partner was low-dose cytarabine.
 
 About 48 in every 100 patients on the combination went into remission, counting those whose blood counts hadn't fully recovered. In the other group it was 13 in 100.
 
+The groups were different sizes, so I've drawn each rate as a group of 100. A dot stays coloured whether the remission lasted a month or a year.
+
+![In VIALE-C, about 48 of every 100 people reached remission with venetoclax versus 13 with placebo. Both groups received low-dose cytarabine.](https://inventcures.github.io/files/venetoclax/remission.png)
+
 The question the investigators had promised to answer was whether people lived longer. At the planned analysis the median was 7.2 months versus 4.1. The difference looked promising, but the trial missed its statistical target.
 
 Six months later[^ref18], with more follow-up, the figures were 8.4 months versus 4.1. This time the result crossed the usual threshold for statistical significance. You can see why doctors wanted the extra information. You can also see why a statistician would insist on deciding *when* to look before anyone sees the numbers. Keep looking often enough and you get more chances to be fooled by luck.
+
+Start at the orange mark. A ratio of 1 means that at a given time, people still alive in each group face the same rate of death. Each dot shows the trial's estimate. The horizontal line shows its 95% confidence interval. Look at the right end of each line.
+
+![The planned hazard ratio for death was 0.75 with a 95% confidence interval of 0.52 to 1.07. Six months later the unplanned estimate was 0.70, with an interval of 0.50 to 0.99.](https://inventcures.github.io/files/venetoclax/survival.png)
+
+The first interval extends past 1. The second stops at 0.99. The two dots barely moved, yet only the second result crossed the statistical threshold.
 
 Would you put the combination on the label? Imagine the patient in front of you can't tolerate azacitidine.
 
@@ -104,6 +122,10 @@ European reviewers[^ref19] were unconvinced that the likely benefit justified th
 Australia's advisers[^ref20] made a point of discussing the patient who couldn't tolerate azacitidine. They thought the risks could be managed and recommended keeping low-dose cytarabine as an option. In September 2021 Australia's Therapeutic Goods Administration granted full registration for use with either azacitidine or low-dose cytarabine.
 
 The US had given accelerated approval in 2018[^ref21] and regular approval in 2020[^ref22] for all three partners. This covered newly diagnosed adults aged 75 or older, or those with other illnesses that ruled out intensive induction chemotherapy.
+
+Read down the last column. The trial was the same in all three places. The decisions about low-dose cytarabine differed.
+
+![The US approved all three partners. Europe included azacitidine and decitabine. Australia included azacitidine and low-dose cytarabine.](https://inventcures.github.io/files/venetoclax/decisions.png)
 
 I used to think "Is venetoclax approved for AML?" was a yes or no question. Now I'd want to know where you live and what goes in the other half of the prescription.
 
@@ -144,6 +166,8 @@ I want to help make better drugs for children with aggressive cancers. When I tr
 Had the researchers collected only the first, we'd have a plausible explanation for why the drug ought to work. Had they collected only the second, we'd have a plausible explanation for why it didn't.
 
 I'm glad somebody thought to keep both.
+
+[Data and code for the five figures](https://github.com/inventcures/inventcures.github.io/blob/master/files/venetoclax/draw.py)
 
 [^ref1]: <https://pmc.ncbi.nlm.nih.gov/articles/PMC7153631/>
 

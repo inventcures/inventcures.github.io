@@ -22,6 +22,8 @@ My mission is to impact medicine and disease through technology:
 
 **Building tools for healthcare** - Using AI and biomedical data to help clinicians make better decisions faster, and to help patients become more engaged in their care.
 
+[What matched in 366 neuroblastoma research images?](/cancer-errors/) I tested an image reuse detector on 59 papers and traced some of its strongest matches to repeated labels.
+
 Explore the [Immune Cell Observatory](/immune-cell-observatory/), an interactive model of CD8⁺ T-cell signalling and division. The paediatric cancer section looks at studies of Ewing sarcoma, AML and CML.
 
 See my [projects](/projects/) for details on computational protein design, bio ML challenges, and regulatory analysis work.

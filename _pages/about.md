@@ -22,6 +22,8 @@ My mission is to impact medicine and disease through technology:
 
 **Building tools for healthcare** - Using AI and biomedical data to help clinicians make better decisions faster, and to help patients become more engaged in their care.
 
+Explore the [Immune Cell Observatory](/immune-cell-observatory/), an interactive model of CD8⁺ T-cell signalling and division. The paediatric cancer section looks at studies of Ewing sarcoma, AML and CML.
+
 See my [projects](/projects/) for details on computational protein design, bio ML challenges, and regulatory analysis work.
 
 Read my notes on [clinical reasoning and AI](/clinical-reasoning/), including Harlan Krumholz's essay on medical authority and expertise, available as a [PDF](/assets/papers/krumholz-2026-beyond-information-asymmetry-in-medicine.pdf).

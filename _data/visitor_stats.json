@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T21:49:43Z",
+  "updated": "2026-12-16T13:33:56Z",
   "since": "2026-11-04",
-  "total_visitors": 820,
+  "total_visitors": 841,
   "countries": [
     {
       "code": "IN",
@@ -11,12 +11,12 @@
     {
       "code": "US",
       "name": "United States",
-      "count": 208
+      "count": 220
     },
     {
       "code": "AU",
       "name": "Australia",
-      "count": 46
+      "count": 48
     },
     {
       "code": "TH",
@@ -29,14 +29,14 @@
       "count": 26
     },
     {
+      "code": "QA",
+      "name": "Qatar",
+      "count": 17
+    },
+    {
       "code": "JP",
       "name": "Japan",
       "count": 13
-    },
-    {
-      "code": "QA",
-      "name": "Qatar",
-      "count": 12
     },
     {
       "code": "SG",
@@ -51,12 +51,12 @@
     {
       "code": "DE",
       "name": "Germany",
-      "count": 6
+      "count": 7
     },
     {
       "code": "KR",
       "name": "South Korea",
-      "count": 6
+      "count": 7
     },
     {
       "code": "ES",

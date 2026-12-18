@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-17T08:35:09Z",
+  "updated": "2026-12-18T08:26:43Z",
   "since": "2026-11-04",
-  "total_visitors": 848,
+  "total_visitors": 857,
   "countries": [
     {
       "code": "IN",
       "name": "India",
-      "count": 394
+      "count": 395
     },
     {
       "code": "US",
       "name": "United States",
-      "count": 222
+      "count": 225
     },
     {
       "code": "AU",
       "name": "Australia",
-      "count": 50
-    },
-    {
-      "code": "TH",
-      "name": "Thailand",
-      "count": 27
+      "count": 52
     },
     {
       "code": "GB",
       "name": "United Kingdom",
+      "count": 28
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
       "count": 27
     },
     {
@@ -41,7 +41,7 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "count": 11
+      "count": 12
     },
     {
       "code": "CH",
@@ -69,6 +69,11 @@
       "count": 5
     },
     {
+      "code": "HK",
+      "name": "Hong Kong",
+      "count": 4
+    },
+    {
       "code": "NL",
       "name": "Netherlands",
       "count": 4
@@ -86,11 +91,6 @@
     {
       "code": "CO",
       "name": "Colombia",
-      "count": 3
-    },
-    {
-      "code": "HK",
-      "name": "Hong Kong",
       "count": 3
     },
     {

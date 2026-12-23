@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-18T08:26:43Z",
+  "updated": "2026-12-23T08:53:30Z",
   "since": "2026-11-04",
-  "total_visitors": 857,
+  "total_visitors": 897,
   "countries": [
     {
       "code": "IN",
       "name": "India",
-      "count": 395
+      "count": 408
     },
     {
       "code": "US",
       "name": "United States",
-      "count": 225
+      "count": 233
     },
     {
       "code": "AU",
@@ -21,12 +21,17 @@
     {
       "code": "GB",
       "name": "United Kingdom",
-      "count": 28
+      "count": 32
     },
     {
       "code": "TH",
       "name": "Thailand",
       "count": 27
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "count": 18
     },
     {
       "code": "QA",
@@ -36,12 +41,7 @@
     {
       "code": "JP",
       "name": "Japan",
-      "count": 13
-    },
-    {
-      "code": "SG",
-      "name": "Singapore",
-      "count": 12
+      "count": 14
     },
     {
       "code": "CH",
@@ -51,12 +51,12 @@
     {
       "code": "DE",
       "name": "Germany",
-      "count": 7
+      "count": 9
     },
     {
       "code": "KR",
       "name": "South Korea",
-      "count": 7
+      "count": 8
     },
     {
       "code": "ES",
@@ -84,8 +84,23 @@
       "count": 4
     },
     {
+      "code": "SE",
+      "name": "Sweden",
+      "count": 4
+    },
+    {
       "code": "AR",
       "name": "Argentina",
+      "count": 3
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "count": 3
+    },
+    {
+      "code": "CN",
+      "name": "China",
       "count": 3
     },
     {
@@ -104,24 +119,14 @@
       "count": 3
     },
     {
-      "code": "SE",
-      "name": "Sweden",
-      "count": 3
-    },
-    {
       "code": "TR",
       "name": "Turkey",
       "count": 3
     },
     {
-      "code": "BR",
-      "name": "Brazil",
-      "count": 2
-    },
-    {
-      "code": "CN",
-      "name": "China",
-      "count": 2
+      "code": "VE",
+      "name": "Venezuela",
+      "count": 3
     },
     {
       "code": "CZ",
@@ -146,11 +151,6 @@
     {
       "code": "AE",
       "name": "United Arab Emirates",
-      "count": 2
-    },
-    {
-      "code": "VE",
-      "name": "Venezuela",
       "count": 2
     },
     {
@@ -181,6 +181,11 @@
     {
       "code": "PK",
       "name": "Pakistan",
+      "count": 1
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
       "count": 1
     },
     {

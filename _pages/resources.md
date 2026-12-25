@@ -51,6 +51,11 @@ Excellent long-form pieces, mostly by Alex Telford and Asimov Press:
 5. **[Why I should have loved biology](https://jsomers.net/i-should-have-loved-biology/){:target="_blank"}**
    A beautiful essay on biology education.
 
+6. **[Reflections on Alnylam](/reflections-on-alnylam/)** by John Maraganore (*Nature Biotechnology*, May 2022)
+   Founding CEO's 19-year retrospective on building Alnylam Pharmaceuticals and pioneering RNAi therapeutics — from IP battles and conquering siRNA delivery (LNPs & GalNAc conjugates) to clinical setbacks, breakthroughs, and biotech culture. · [Summary page](/reflections-on-alnylam/) · [Direct PDF](/files/reflections-on-alnylam.pdf){:target="_blank" rel="noopener"} · [Original paper (DOI)](https://doi.org/10.1038/s41587-022-01304-3){:target="_blank" rel="noopener"}
+
+   <div style="margin: 0.5rem 0 0; padding: 0.65rem 0.9rem; background: #fffbeb; border-left: 3px solid #d97706; border-radius: 4px; font-size: 0.875rem; color: #555;"><strong>Disclaimer:</strong> I do not claim any intellectual property (IP), copyright, or trademark rights over this paper. All rights belong to the original author and publisher (<em>Nature Biotechnology</em> / Springer Nature). It is reproduced here solely for public academic research benefit.</div>
+
 ---
 
 ## Rare Genetic Diseases

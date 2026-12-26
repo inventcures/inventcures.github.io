@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-23T08:53:30Z",
+  "updated": "2026-12-26T08:46:37Z",
   "since": "2026-11-04",
-  "total_visitors": 897,
+  "total_visitors": 936,
   "countries": [
     {
       "code": "IN",
       "name": "India",
-      "count": 408
+      "count": 435
     },
     {
       "code": "US",
       "name": "United States",
-      "count": 233
+      "count": 240
     },
     {
       "code": "AU",
@@ -44,14 +44,14 @@
       "count": 14
     },
     {
+      "code": "DE",
+      "name": "Germany",
+      "count": 13
+    },
+    {
       "code": "CH",
       "name": "Switzerland",
       "count": 10
-    },
-    {
-      "code": "DE",
-      "name": "Germany",
-      "count": 9
     },
     {
       "code": "KR",
@@ -69,6 +69,11 @@
       "count": 5
     },
     {
+      "code": "SE",
+      "name": "Sweden",
+      "count": 5
+    },
+    {
       "code": "HK",
       "name": "Hong Kong",
       "count": 4
@@ -81,11 +86,6 @@
     {
       "code": "PL",
       "name": "Poland",
-      "count": 4
-    },
-    {
-      "code": "SE",
-      "name": "Sweden",
       "count": 4
     },
     {

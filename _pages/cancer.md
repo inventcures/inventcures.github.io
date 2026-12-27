@@ -10,7 +10,7 @@ layout: default
 <h1>Why Cancer</h1>
 <h2 style="color: #666; font-weight: normal;">Family, faith, storytelling, and why I named myself tp53</h2>
 
-<p><em>By Ashish Makani (tp53) &middot; March 30, 2026</em></p>
+<p><em>Updated: December 27, 2026</em></p>
 
 <p><em>Also published on <a href="https://onco.substack.com" target="_blank" rel="noopener">onco.substack.com</a></em></p>
 

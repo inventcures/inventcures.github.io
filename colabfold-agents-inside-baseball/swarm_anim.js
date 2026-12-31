@@ -4,7 +4,7 @@
    across 16 days (Dec 16–31, 2026):
      Mode 1: Living Force-Swarm (radial spring + collision repulsion physics)
      Mode 2: Leaderboard Race (Top 12 Independent + SYNERGY bar morph/reorder)
-   Saloni & OOD broadsheet compliant: #FAF8F2 paper, 5-hue Okabe-Ito palette,
+   Saloni & Distill.pub/Tufte compliant: #FFFFFF ground, 5-hue Okabe-Ito palette,
    horizontal text ONLY (0 deg), zero dark mode/neon, prefers-reduced-motion.
    ========================================================================= */
 (function () {
@@ -431,9 +431,10 @@
         y: RH - 50,
         "text-anchor": "end",
         fill: C.rule,
-        "font-family": 'Georgia, "Iowan Old Style", serif',
-        "font-size": 46,
-        "font-weight": 700,
+        "font-family": 'Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif',
+        "font-size": 44,
+        "font-weight": 600,
+        "letter-spacing": "-0.03em",
         class: "svg-num",
       },
       frames[st.dayInt].label

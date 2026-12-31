@@ -1,6 +1,6 @@
 // Generated from videos.json — do not edit manually without updating videos.json.
 window.SWARM_VIDEOS = {
-  "updated_at_utc": "2026-12-31T15:06:00Z",
+  "updated_at_utc": "2026-12-31T15:12:00Z",
   "explainer": {
     "slot": "explainer",
     "id": "5PZlntDzWfY",
@@ -24,8 +24,22 @@ window.SWARM_VIDEOS = {
   "comedy_intro": "One of my bucket-list goals for 2027 is to perform nerdy stand-up comedy — the TAM is tiny, I know :) So I thought, why not pit 3 Claude cuts against 2 Gemini cuts and get some inspo and digital 'nudges' from my own AI agent swarms? Watch all five below and judge for yourself.",
   "comedy_festival": [
     {
-      "slot": "claude-3",
+      "slot": "claude-2",
       "featured": true,
+      "tab_label": "EVERYONE IN TOWN",
+      "model_group": "Claude",
+      "genre": "Faux-noir & ad-whiplash",
+      "title": "Claude: EVERYONE IN TOWN IS MAKING SOMETHING FASTER",
+      "deck": "A small-town mystery with one wedding, no crime, and a $15.82 discrepancy.",
+      "id": "Gss3sKhEvEs",
+      "url": "https://youtu.be/Gss3sKhEvEs",
+      "status": "live",
+      "status_label": "Live",
+      "duration": "05:00",
+      "synopsis": "A bone-dry local historian tours a town of 76 AI swarm participants who are all making something faster, and finally gets an answer to the question nobody asked: what for? (Faux-noir × wholesome-ad-whiplash satire, Claude #2 in a five-film comedy bake-off.)"
+    },
+    {
+      "slot": "claude-3",
       "tab_label": "Swarms in the Wild",
       "model_group": "Claude (Opus 5.5)",
       "genre": "Audubon field study",
@@ -49,19 +63,6 @@ window.SWARM_VIDEOS = {
       "status_label": "Live",
       "duration": "04:49",
       "synopsis": "A deadpan corporate incident review trying and failing to stay blameless while reading aloud the real receipts, the surprise cloud bill, and four humbling benchmark reversals."
-    },
-    {
-      "slot": "claude-2",
-      "tab_label": "EVERYONE IN TOWN",
-      "model_group": "Claude",
-      "genre": "Faux-noir & ad-whiplash",
-      "title": "Claude: EVERYONE IN TOWN (Faux-Noir & Ad-Whiplash)",
-      "id": "Gss3sKhEvEs",
-      "url": "https://youtu.be/Gss3sKhEvEs",
-      "status": "live",
-      "status_label": "Live",
-      "duration": "05:00",
-      "synopsis": "A rain-slicked detective voiceover interrupted by overly cheerful product spots, tracking down who actually shipped the fixes while the crowd kept posting."
     },
     {
       "slot": "gemini-1",

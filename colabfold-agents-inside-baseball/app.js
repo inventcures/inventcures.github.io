@@ -1803,20 +1803,21 @@
       h("aside", { class: "featured-band" }, [
         buildVideoFacade({
           ...pick,
-          title: "Claude: Swarms in the Wild (Audubon Field Study)",
-          format: "04:49",
+          title: "EVERYONE IN TOWN IS MAKING SOMETHING FASTER",
+          format: "Faux-noir satire",
         }),
         h("div", null, [
-          h("p", { class: "featured-band-kicker" }, "Featured film · Claude (Opus 5.5) · 4:49"),
-          h("h2", { class: "featured-band-title" }, "Swarms in the Wild: A Field Study (with Exhibits)"),
+          h("p", { class: "featured-band-kicker" }, "Claude · 5:00"),
+          h("h2", { class: "featured-band-title" }, "EVERYONE IN TOWN IS MAKING SOMETHING FASTER"),
           h(
             "p",
-            { class: "featured-band-copy" },
-            "A deadpan Audubon natural-history study comparing OpenAI's poetry-writing EIM-1 flock against ColabFold's 76-agent burrow. Authored blind by Claude Opus 5.5, with every number checked verbatim against the logs below."
+            { class: "featured-band-copy", style: "color:#111111; font-weight:500; margin-bottom:0.4rem;" },
+            pick.deck || "A small-town mystery with one wedding, no crime, and a $15.82 discrepancy."
           ),
+          h("p", { class: "featured-band-copy" }, pick.synopsis),
           h("div", { class: "featured-band-actions" }, [
             h("a", { class: "yt-ext-link", href: pick.url, target: "_blank", rel: "noopener noreferrer" }, "Open on YouTube ↗"),
-            h("a", { href: "#screening-room" }, "All 5 rival Claude vs. Gemini cuts + 9-min explainer ↓"),
+            h("a", { href: "#screening-room" }, "See all 5 rival Claude vs. Gemini cuts + 9-min explainer ↓"),
           ]),
         ]),
       ])
@@ -1909,7 +1910,7 @@
     DATA = window.SWARM_DATA;
     VIDEOS = window.SWARM_VIDEOS || null;
     if (!DATA) {
-      document.body.innerHTML = "<p style='padding:2rem;font-family:Georgia,serif;'>Unable to load <code>data.js</code>. Run <code>python3 synergy/dashboard/build_data.py</code> first.</p>";
+      document.body.innerHTML = "<p style='padding:2rem;font-family:Inter,sans-serif;'>Unable to load <code>data.js</code>. Run <code>python3 synergy/dashboard/build_data.py</code> first.</p>";
       return;
     }
     bindEvents();

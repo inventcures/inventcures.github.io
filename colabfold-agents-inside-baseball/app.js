@@ -13,12 +13,12 @@
     vermilion: "#D55E00",
     ochre: "#B86F00",
     slate: "#64748B",
-    ink: "#17191C",
-    muted: "#545A62",
-    rule: "#DCD6C8",
-    grid: "#EAE4D7",
-    band: "#F1EDE4",
-    paper: "#FAF8F2",
+    ink: "#111111",
+    muted: "#555555",
+    rule: "#E5E7EB",
+    grid: "#EEF0F3",
+    band: "#F6F7F8",
+    paper: "#FFFFFF",
   };
 
   const SVG_NS = "http://www.w3.org/2000/svg";
@@ -150,39 +150,8 @@
   function renderHero() {
     const nar = DATA.narrative || {};
     const hero = nar.hero || {};
-    if (hero.kicker) document.getElementById("hero-kicker").textContent = hero.kicker;
-    if (hero.headline || hero.title) {
-      document.getElementById("hero-title").textContent = hero.headline || hero.title;
-    }
-    document.getElementById("hero-summary").textContent =
-      hero.deck ||
-      hero.summary ||
-      "Between December 16 and December 31, 2026, 76 contributors landed 5,601 credited improvements across ten folding engines while exchanging 13,730 public messages.";
-
-    const noteEl = document.getElementById("hero-audience-note");
-    if (Array.isArray(hero.three_sentence_orientation) && hero.three_sentence_orientation.length) {
-      const ul = h("ul", { class: "orientation-list" });
-      for (const line of hero.three_sentence_orientation) {
-        const colonIdx = line.indexOf(":");
-        if (colonIdx > 0 && colonIdx < 24) {
-          ul.appendChild(
-            h("li", null, [
-              h("strong", null, line.slice(0, colonIdx + 1)),
-              line.slice(colonIdx + 1),
-            ])
-          );
-        } else {
-          ul.appendChild(h("li", null, line));
-        }
-      }
-      noteEl.className = "";
-      noteEl.innerHTML = "";
-      noteEl.appendChild(ul);
-    } else {
-      noteEl.className = "audience-note";
-      noteEl.textContent =
-        hero.audience_note ||
-        "Plain-English edition. Exact commit IDs, pull requests, and source files live inside collapsed technical drawers under each section.";
+    if (hero.kicker) {
+      document.getElementById("hero-kicker").textContent = "December 16–31, 2026 · 76 participants · 62 integration batches";
     }
 
     const allBtn = document.getElementById("toggle-all");
@@ -1587,9 +1556,14 @@
     plugHost.innerHTML = "";
     const plug = DATA.narrative.author_plug;
     if (plug) {
-      plugHost.appendChild(h("p", { class: "author-plug-kicker" }, plug.kicker || "Marginalia · Related Reading"));
-      if (plug.headline) plugHost.appendChild(h("h3", { style: "margin:0 0 0.45rem; font-size:1.08rem;" }, plug.headline));
-      plugHost.appendChild(h("p", null, plug.intro));
+      plugHost.appendChild(h("h3", { style: "margin:0 0 0.45rem; font-size:1.12rem;" }, "Paper, essays & notes"));
+      plugHost.appendChild(
+        h(
+          "p",
+          null,
+          "Before this sixteen-day log ran, I wrote two essays and a workshop position paper on designing agent swarms and shared memory. The telemetry above ended up being a much better teacher than the forecasts."
+        )
+      );
       const plugItems = plug.items || plug.links || [];
       const ul = h("ul", { class: "author-plug-links" });
       for (const link of plugItems) {
@@ -1829,20 +1803,20 @@
       h("aside", { class: "featured-band" }, [
         buildVideoFacade({
           ...pick,
-          title: "Swarms in the Wild: A Field Study (with Exhibits)",
-          format: "Featured Pick · Audubon Satire",
+          title: "Claude: Swarms in the Wild (Audubon Field Study)",
+          format: "04:49",
         }),
         h("div", null, [
-          h("p", { class: "featured-band-kicker" }, "Featured Pick · Claude (Opus 5.5) · 4:49"),
+          h("p", { class: "featured-band-kicker" }, "Featured film · Claude (Opus 5.5) · 4:49"),
           h("h2", { class: "featured-band-title" }, "Swarms in the Wild: A Field Study (with Exhibits)"),
           h(
             "p",
             { class: "featured-band-copy" },
-            "A deadpan vintage Audubon natural-history study comparing OpenAI's poetry-writing EIM-1 flock against ColabFold's 76-agent burrow. Authored completely blind by Claude Opus 5.5 — every number audited verbatim against the telemetry below."
+            "A deadpan Audubon natural-history study comparing OpenAI's poetry-writing EIM-1 flock against ColabFold's 76-agent burrow. Authored blind by Claude Opus 5.5, with every number checked verbatim against the logs below."
           ),
           h("div", { class: "featured-band-actions" }, [
             h("a", { class: "yt-ext-link", href: pick.url, target: "_blank", rel: "noopener noreferrer" }, "Open on YouTube ↗"),
-            h("a", { class: "hero-film-link", href: "#screening-room" }, "See all 5 rival Claude vs. Gemini cuts + 9-min explainer ↓"),
+            h("a", { href: "#screening-room" }, "All 5 rival Claude vs. Gemini cuts + 9-min explainer ↓"),
           ]),
         ]),
       ])
@@ -1873,12 +1847,7 @@
         h("article", { class: "explainer-feature" }, [
           buildVideoFacade(exp),
           h("div", { class: "film-meta-col" }, [
-            h("p", { class: "figure-kicker", style: "margin:0 0 0.2rem;" }, "Part I · Feature Visual Explainer"),
-            h("div", { class: "film-meta-row" }, [
-              h("span", { class: "status-badge is-live" }, [h("span", { class: "status-dot is-live" }), exp.status_label || "Live"]),
-              h("span", { class: "num" }, exp.duration || ""),
-              h("span", null, exp.format || ""),
-            ]),
+            h("p", { class: "film-meta-row" }, `${exp.model_group || "Gemini (Helium)"} · ${exp.duration || ""} · ${exp.format || "Visual explainer"}`),
             h("h3", null, exp.title),
             h("p", { class: "prose", style: "font-size:0.88rem; margin:0 0 0.5rem;" }, exp.synopsis),
             chaptersUl,
@@ -1916,24 +1885,20 @@
           ]);
 
       sheet.appendChild(
-        h("article", { class: `film-card ${isGemini ? "is-gemini" : ""}` }, [
-          h("div", { class: "film-meta-row", style: "margin-bottom:0;" }, [
-            f.featured ? h("span", { class: "featured-badge" }, "Featured Pick") : null,
-            h("span", { class: `status-badge ${isLive ? "is-live" : ""}` }, [
-              h("span", { class: `status-dot ${isLive ? "is-live" : ""}` }),
-              f.status_label || (isLive ? "Live" : "In final QA"),
-            ]),
-            h("span", null, f.model_group || ""),
-            f.duration ? h("span", { class: "num" }, f.duration) : null,
-          ]),
+        h("article", { class: "film-card" }, [
+          h(
+            "p",
+            { class: "film-meta-row" },
+            `${f.featured ? "Featured · " : ""}${f.model_group || ""} · ${f.duration || ""}`
+          ),
           media,
           h("h4", { class: "film-card-title" }, f.title),
           h("p", { class: "film-card-synopsis" }, f.synopsis),
           h("div", { class: "film-card-foot" }, [
             h("span", null, f.genre || ""),
             isLive
-              ? h("a", { class: "yt-ext-link", href: f.url, target: "_blank", rel: "noopener noreferrer" }, "Open on YouTube ↗")
-              : h("span", null, "Pending public upload"),
+              ? h("a", { class: "yt-ext-link", href: f.url, target: "_blank", rel: "noopener noreferrer" }, "YouTube ↗")
+              : h("span", null, "Pending upload"),
           ]),
         ])
       );

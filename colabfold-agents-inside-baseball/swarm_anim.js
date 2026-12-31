@@ -11,12 +11,12 @@
   "use strict";
 
   const C = {
-    paper: "#FAF8F2",
-    band: "#F1EDE4",
-    rule: "#DCD6C8",
-    grid: "#EAE4D7",
-    ink: "#17191C",
-    muted: "#545A62",
+    paper: "#FFFFFF",
+    band: "#F6F7F8",
+    rule: "#E5E7EB",
+    grid: "#EEF0F3",
+    ink: "#111111",
+    muted: "#555555",
     navy: "#0F2942",
     teal: "#0D7377",
     vermilion: "#D55E00",
@@ -188,7 +188,7 @@
     mount.innerHTML = "";
     const fig = hEl("figure", { class: "figure-card theater-card" });
 
-    fig.appendChild(hEl("p", { class: "figure-kicker" }, "Interactive Replay · Real 16-Day Swarm Evolution (Dec 16–31, 2026)"));
+    fig.appendChild(hEl("p", { class: "figure-kicker" }, "Interactive replay · Dec 16–31, 2026"));
     const titleEl = hEl("h3", { class: "figure-title" }, "Watch 76 contributors assemble around one integration hub — and shift to safety-gating on Dec 30");
     fig.appendChild(titleEl);
     const subEl = hEl(

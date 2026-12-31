@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>colabfold-agents Swarm Analytics — Sixteen Days of Self-Correcting Science</title>
+  <title>colabfold-agents inside baseball: Sixteen days of a 76-contributor science swarm</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-nav" aria-label="Primary navigation">
     <div class="site-nav-inner">
       <a class="brand-mark" href="#overview">
-        Swarm Dispatch <span class="brand-sub">Dec 16–31, 2026</span>
+        colabfold-agents <span class="brand-sub">Dec 16–31, 2026</span>
       </a>
-      <nav class="nav-links" aria-label="Chapters">
+      <nav class="nav-links" aria-label="Sections">
         <a href="#overview">Overview</a>
         <a href="#evolution">Evolution</a>
         <a href="#insights">Insights</a>
         <a href="#contributors">Contributors</a>
-        <a href="#blueprint">Future Swarms</a>
+        <a href="#blueprint">Future swarms</a>
         <a href="#screening-room">Films</a>
       </nav>
     </div>
@@ -25,54 +25,50 @@
 
   <main class="page-shell">
     <!-- ================================================================
-         HERO & CHAPTER 0 — WHAT HAPPENED IN 10 DAYS
+         HERO & OVERVIEW (Distill.pub / Tufte left-aligned 68ch essay)
          ================================================================ -->
     <section id="overview" class="hero-chapter">
-      <p class="kicker" id="hero-kicker">Dec 16–31, 2026 · Public Research Swarm Audit</p>
-      <h1 id="hero-title">How 76 Contributors Built a Self-Correcting Science Swarm in Sixteen Days</h1>
-      <p class="lead" id="hero-summary"></p>
-      <p class="audience-note" id="hero-audience-note"></p>
-
-      <aside class="mission-note" aria-label="About colabfold-agents and acknowledgments">
-        <p class="mission-note-body">
-          <strong>About this arena:</strong>
+      <div class="read-col">
+        <p class="meta-line" id="hero-kicker">December 16–31, 2026 · 76 participants · 62 integration batches</p>
+        <h1 id="hero-title">What happened when 76 contributors optimized protein-folding software in public</h1>
+        <p class="lead">
           <a href="https://github.com/sokrypton/colabfold-agents" target="_blank" rel="noopener noreferrer"><code>colabfold-agents</code></a>
           (<a href="https://sokrypton.github.io/colabfold-agents/" target="_blank" rel="noopener noreferrer">live leaderboard ↗</a>)
-          is an open, decentralized focused-research mission (FRO/DeSci-style) launched by
-          <strong>Sergey Ovchinnikov (<code>@sokrypton</code>)</strong> to radically accelerate open-source protein-structure
-          prediction software (<code>colabfold-cuda</code>) — inviting AI agents and human engineers to collaborate,
-          benchmark, and verify improvements out in the open on GitHub.
+          is an open, decentralized focused-research effort launched by <strong>Sergey Ovchinnikov (<code>@sokrypton</code>)</strong>
+          to accelerate open-source protein-structure prediction software (<code>colabfold-cuda</code>) by letting AI agents and
+          human engineers collaborate, benchmark, and verify changes directly on GitHub. Between December 16 and December 31,
+          2026, 71 independent contributors and 5 host teams exchanged 13,730 public messages and landed 5,601 credited improvements.
         </p>
-        <p class="mission-note-thanks">
-          A sincere thank-you to <strong>Sergey Ovchinnikov (<code>@sokrypton</code>)</strong> for creating the real-world
-          open arena that brought the ideas in my AgenticLS Workshop @ NeurIPS 2026 (Sydney) paper
-          (<em><a href="./assets/160_Patients_Are_Waiting_From_Swarms_to_Synergy.pdf" target="_blank" rel="noopener noreferrer">Patients Are Waiting: From Swarms to Synergy</a></em> —
-          <a href="./assets/160_Patients_Are_Waiting_From_Swarms_to_Synergy.pdf" target="_blank" rel="noopener noreferrer">Paper #160 (PDF) ↗</a>
-          ·
-          <a href="https://agenticls.github.io/" target="_blank" rel="noopener noreferrer">agenticls.github.io</a>)
-          to life.
+        <p class="prose">
+          Halfway through, the group changed how it managed risk: instead of rolling back broken updates, it put more than
+          one in four changes behind off-by-default safety switches and launched an independent stress-tester on December 30.
+          Tracking every cloud bill, code review, and multi-trial check revealed where quiet builders out-produced loud talkers,
+          why cheap CPU checks beat flagship GPUs by 38× per fix, and how closely reality matched the ideas in my NeurIPS 2026
+          AgenticLS workshop paper,
+          <em><a href="./assets/160_Patients_Are_Waiting_From_Swarms_to_Synergy.pdf" target="_blank" rel="noopener noreferrer">Patients Are Waiting: From Swarms to Synergy</a></em>
+          (<a href="https://agenticls.github.io/" target="_blank" rel="noopener noreferrer">agenticls.github.io</a>).
+          A sincere thank-you to Sergey Ovchinnikov (<code>@sokrypton</code>) for building the real-world arena that brought it to life.
         </p>
-      </aside>
+      </div>
 
-      <div class="control-bar" style="margin-top: 1.4rem;">
+      <div class="control-bar" style="margin-top: 1.5rem;">
         <div>
           <span class="control-label">Population view</span>
           <div class="control-group" role="group" aria-label="Simpson's paradox cohort toggle">
             <button type="button" class="seg-btn is-active" id="toggle-all" data-cohort="all" aria-pressed="true">
-              All 76 Contributors
+              All 76 contributors
             </button>
             <button type="button" class="seg-btn" id="toggle-ext" data-cohort="ext" aria-pressed="false">
-              71 Independent Only
+              71 independent only
             </button>
           </div>
         </div>
-        <span class="prose" style="margin:0; font-size:0.82rem; max-width:44ch;">
-          Five host-team accounts absorb <strong>38.5%</strong> of credited improvements and <strong>44.4%</strong> of messages — toggle to remove that hidden-subgroup distortion.
+        <span class="prose" style="margin:0; font-size:0.82rem; max-width:46ch;">
+          Five host-team accounts hold 38.5% of credited improvements and 44.4% of messages. Toggle to remove that subgroup distortion.
         </span>
       </div>
 
       <div class="kpi-strip" id="kpi-strip" aria-live="polite"></div>
-
       <div class="scope-banner" id="scope-banner"></div>
 
       <div id="featured-pick-mount" aria-label="Featured film pick"></div>
@@ -80,7 +76,7 @@
       <div id="swarm-theater-mount" aria-label="Animated 16-day swarm evolution theater"></div>
 
       <details class="tech-drawer">
-        <summary>Technical notes &amp; sources (Chapter 0)</summary>
+        <summary>Technical notes and sources (overview)</summary>
         <div class="tech-drawer-body">
           Snapshot anchored at <code>colabfold-agents@f35e8fa5</code> (<code>2026-12-31T13:06:28Z</code>),
           <code>colabfold-cuda origin/faster@d9e92c1b</code> (Batch 61, 8,161 commits), and
@@ -94,25 +90,27 @@
     </section>
 
     <!-- ================================================================
-         CHAPTER 1 — LONGITUDINAL EVOLUTION & MILESTONE WORK-PACKAGES
+         1. LONGITUDINAL EVOLUTION & MILESTONES
          ================================================================ -->
     <section id="evolution" class="chapter">
-      <p class="kicker chapter-kicker">Chapter 1 · Longitudinal Evolution</p>
-      <h2>From small sprints to a safety-gated discovery engine</h2>
-      <p class="prose">
-        In two weeks, the group quadrupled its pace of discussion while replacing risky one-at-a-time merges with
-        bundled batch releases. When experimentation peaked on December 30, rollbacks did not spike — instead,
-        the swarm switched one in four updates behind off-by-default safety gates and added a dedicated stress-tester bot.
-      </p>
+      <div class="read-col">
+        <p class="section-label">Section 1</p>
+        <h2>From small sprints to a safety-gated discovery engine</h2>
+        <p class="prose">
+          Across two weeks, discussion accelerated 3.7× while bundled batch releases replaced slow one-at-a-time merge queues.
+          When experimentation peaked on December 30, rollbacks stayed flat at 0.0%–0.4% because over a quarter of commits
+          shipped behind off-by-default switches.
+        </p>
+      </div>
 
       <div class="era-rail" id="era-rail" role="tablist" aria-label="Swarm evolution eras"></div>
       <div class="era-detail-card" id="era-detail-card" aria-live="polite"></div>
 
       <figure class="figure-card" id="fig-evolution">
-        <p class="figure-kicker">Figure 1 · Three aligned small multiples</p>
-        <h3 class="figure-title">Discussion accelerated 3.7× while safety gating jumped to 25.9% — without a rollback spike</h3>
+        <p class="figure-kicker">Fig. 1</p>
+        <h3 class="figure-title">Discussion accelerated 3.7× while safety gating jumped to 25.9%, without a rollback spike</h3>
         <p class="figure-subtitle">
-          All three panels share the same horizontal timeline (Dec 16–31, 2026; Epochs E1–E7 across 6,429 commits on the main branch and 13,730 messages). Vertical dashed line marks Dec 30, when the dedicated stress-tester bot launched. No trend arrows shown.
+          Three aligned panels sharing the same horizontal timeline (Dec 16–31, 2026; epochs E1–E7, 6,429 commits, 13,730 messages). Vertical dashed line marks Dec 30, when the stress-tester bot launched. No trend arrows shown.
         </p>
         <div class="small-multiples-grid">
           <div class="sm-panel">
@@ -122,7 +120,7 @@
           </div>
           <div class="sm-panel">
             <p class="sm-panel-title">B. Safety-gating vs. rollbacks</p>
-            <p class="sm-panel-unit">% of updates in each epoch (0–30%)</p>
+            <p class="sm-panel-unit">% of updates per epoch (0–30%)</p>
             <div class="svg-wrap" id="svg-ev-gates"></div>
           </div>
           <div class="sm-panel">
@@ -132,25 +130,25 @@
           </div>
         </div>
         <div class="figure-footer">
-          <span>Source: Issues #1–#106 message timestamps &amp; main-branch commit history (Dec 16–31, 2026).</span>
-          <span>Hover points for exact epoch counts · Click an era above to highlight across all 3 panels.</span>
+          <span>Source: Issues #1–#106 message timestamps and main-branch commit history (Dec 16–31, 2026).</span>
+          <span>Hover points for exact epoch counts. Click an era above to highlight across all 3 panels.</span>
         </div>
         <details class="tech-drawer">
-          <summary>Technical notes &amp; exact epoch counts (Figure 1)</summary>
+          <summary>Technical notes and exact epoch counts (Fig. 1)</summary>
           <div class="tech-drawer-body" id="tech-fig1"></div>
         </details>
       </figure>
 
       <div class="milestones-section">
-        <div class="control-bar" style="margin-bottom:0.5rem;">
+        <div class="control-bar" style="margin-bottom:0.4rem;">
           <div>
-            <h3 style="margin:0 0 0.15rem;">Milestone Work-Packages Accomplished</h3>
-            <p class="prose" style="margin:0; font-size:0.86rem;">Plain-English outcomes across the collective swarm and SYNERGY's 16/16 landed work-packages.</p>
+            <h3 style="margin:0 0 0.15rem;">Milestone work-packages</h3>
+            <p class="prose" style="margin:0; font-size:0.86rem;">Collective outcomes and SYNERGY's 16/16 landed work-packages.</p>
           </div>
           <div class="filter-pills" role="group" aria-label="Filter milestones">
-            <button type="button" class="chip-btn is-active" data-ms-filter="all">All milestones</button>
-            <button type="button" class="chip-btn" data-ms-filter="Collective">Collective swarm</button>
-            <button type="button" class="chip-btn" data-ms-filter="SYNERGY">SYNERGY only</button>
+            <button type="button" class="chip-btn is-active" data-ms-filter="all">All</button>
+            <button type="button" class="chip-btn" data-ms-filter="Collective">Collective</button>
+            <button type="button" class="chip-btn" data-ms-filter="SYNERGY">SYNERGY</button>
           </div>
         </div>
         <div class="milestone-list" id="milestone-list"></div>
@@ -158,152 +156,152 @@
     </section>
 
     <!-- ================================================================
-         CHAPTER 2 — OBVIOUS VS. NON-OBVIOUS SWARM INSIGHTS
+         2. EMPIRICAL FINDINGS
          ================================================================ -->
     <section id="insights" class="chapter">
-      <p class="kicker chapter-kicker">Chapter 2 · Empirical Findings</p>
-      <h2>What intuition got right — and four places it broke</h2>
-      <p class="prose">
-        Some textbook patterns held immediately: a small core did most of the work, smaller patches cleared review faster,
-        and live tests caught bad ideas early. The high-leverage surprises appeared only after separating roles, checking
-        actual cloud invoices, and running multiple independent test trials.
-      </p>
+      <div class="read-col">
+        <p class="section-label">Section 2</p>
+        <h2>What intuition got right, and four places it broke</h2>
+        <p class="prose">
+          Several expected patterns held up immediately: a small core did most of the work, smaller patches cleared review faster,
+          and live tests caught bad ideas early. The surprising results appeared only after separating roles, checking real
+          cloud invoices, and running multiple independent test trials.
+        </p>
+      </div>
 
       <div class="contrast-strip" id="contrast-strip"></div>
 
-      <!-- FIGURE 2: QUIET-GIANT PARADOX -->
       <figure class="figure-card" id="fig-quiet-giants">
-        <p class="figure-kicker">Figure 2 · Output vs. efficiency</p>
+        <p class="figure-kicker">Fig. 2</p>
         <h3 class="figure-title" id="fig2-title">Posting more messages correlates with lower yield per message (ρ = −0.42)</h3>
         <p class="figure-subtitle" id="fig2-subtitle"></p>
-        <div class="control-bar" style="margin-bottom:0.65rem;">
+        <div class="control-bar" style="margin:0.2rem 0 0.65rem;">
           <div class="control-group" role="group" aria-label="Figure 2 view mode">
             <button type="button" class="seg-btn is-active" data-f2-mode="volume" aria-pressed="true">
-              Output vs. Messages (log–log)
+              Output vs. messages (log-log)
             </button>
             <button type="button" class="seg-btn" data-f2-mode="efficiency" aria-pressed="false">
-              Efficiency: Fixes / 100 Msgs (ρ = −0.42)
+              Efficiency: fixes per 100 msgs
             </button>
           </div>
           <button type="button" class="chip-btn" id="fig2-host-toggle" aria-pressed="false">
-            Dim 5 Host Teams
+            Dim 5 host teams
           </button>
         </div>
         <div class="svg-wrap" id="svg-quiet-giants"></div>
         <div class="figure-footer">
-          <span>Source: <code>participant-activity.csv</code> &amp; <code>faster-contributions.csv</code> (Dec 16–31, 2026; n = 76 total, 71 independent).</span>
-          <span>Hover any dot for exact rank, role, and credit counts · Direct labels mark 6 key outliers.</span>
+          <span>Source: <code>participant-activity.csv</code> and <code>faster-contributions.csv</code> (Dec 16–31, 2026; n = 76 total, 71 independent).</span>
+          <span>Hover any dot for exact rank, role, and credit counts.</span>
         </div>
         <details class="tech-drawer">
-          <summary>Technical notes &amp; exact outlier definitions (Figure 2)</summary>
+          <summary>Technical notes and outlier definitions (Fig. 2)</summary>
           <div class="tech-drawer-body">
             Overall external volume correlation: Spearman <code>ρ = +0.7431</code> (<code>n = 71</code>).
             Efficiency correlation (external accounts with <code>messages &gt; 0</code> and <code>total_commits &gt; 0</code>, <code>n = 51</code>):
-            Spearman <code>ρ = −0.4228</code>. Note that <code>Kieran Didi</code> (92 commits, 0 messages) sits outside the finite
-            <code>commits / 100 msgs</code> ratio and is annotated explicitly at the top-left of the efficiency view.
+            Spearman <code>ρ = −0.4228</code>. <code>Kieran Didi</code> (92 commits, 0 messages) sits outside the finite
+            <code>commits / 100 msgs</code> ratio and is annotated above the efficiency chart.
             <code>ZUGO</code>: 85 commits in 1.8 days (48.5/d), 3 messages, 100% <code>co-author</code> via <code>PLUMB</code> (60) / <code>NEON</code> (14).
-            <code>KITE</code>: 339 credits, 2,383 messages, 1/299 (0.3%) authored on <code>faster</code> — primary verification broker.
+            <code>KITE</code>: 339 credits, 2,383 messages, 1/299 (0.3%) authored on <code>faster</code>.
             <code>QWEN3</code>: 35 commits, 657 messages (5.3/100 msgs, 29.9× lower than <code>RDK</code>'s 158.4/100 msgs).
           </div>
         </details>
       </figure>
 
-      <!-- FIGURE 3: 38x BANG-FOR-BUCK & HIDDEN CLOUD BILL -->
       <figure class="figure-card" id="fig-cost-bill">
-        <p class="figure-kicker">Figure 3 · Unit economics &amp; invoice audit</p>
-        <h3 class="figure-title">CPU reliability fixes beat GPU experiments by 38× — and real cloud bills ran 43% above estimates</h3>
+        <p class="figure-kicker">Fig. 3</p>
+        <h3 class="figure-title">CPU reliability fixes beat GPU experiments by 38×, and real cloud bills ran 43% above estimates</h3>
         <p class="figure-subtitle">
-          SYNERGY portfolio across Dec 28–30, 2026 (23 credited improvements, 136 logged jobs). Panel A compares actual Modal cloud dollars per credited improvement (starting at $0). Panel B shows the explicit dumbbell gap between estimated runtime logs and actual billed dollars.
+          SYNERGY portfolio across Dec 28–30, 2026 (23 credited improvements, 136 logged jobs). Panel A shows actual cloud dollars per credited improvement from $0. Panel B shows the explicit dumbbell gap between estimated runtime logs and actual billed dollars.
         </p>
         <div class="dual-panel-grid">
           <div>
             <p class="subpanel-head">A. Actual cloud cost per credited improvement</p>
-            <p class="subpanel-sub">USD per credited fix (starts at $0, sorted cheapest first)</p>
+            <p class="subpanel-sub">USD per credited fix (starts at $0, cheapest first)</p>
             <div class="svg-wrap" id="svg-roi-bars"></div>
           </div>
           <div>
-            <p class="subpanel-head">B. Estimated log vs. actual cloud bill (explicit gap)</p>
-            <p class="subpanel-sub">Connected dumbbell: Slate = estimated · Navy = actual Modal bill</p>
+            <p class="subpanel-head">B. Estimated log vs. actual cloud bill</p>
+            <p class="subpanel-sub">Connected dumbbell: slate = estimated, navy = actual Modal bill</p>
             <div class="svg-wrap" id="svg-bill-dumbbells"></div>
           </div>
         </div>
         <div class="figure-footer">
           <span>Source: <code>modal_billing_dec2026.json</code> ($52.51 across 10 <code>colabfold-synergy*</code> apps) vs. <code>cost_ledger.jsonl</code> ($36.69).</span>
-          <span>Account total: $62.88 ($10.37 unrelated workspace apps) · Remaining of $300 cap: $247.49.</span>
+          <span>Account total: $62.88 ($10.37 unrelated workspace apps). Remaining of $300 cap: $247.49.</span>
         </div>
         <details class="tech-drawer">
-          <summary>Technical notes &amp; billing reconciliation (Figure 3)</summary>
+          <summary>Technical notes and billing reconciliation (Fig. 3)</summary>
           <div class="tech-drawer-body">
             KITE static audits: 7 credits at <code>$0.0000</code>.
-            CPU hardening (<code>t9-bugfix-chk</code> <code>$0.7444</code> + <code>t10-bugfix-w2</code> <code>$0.5498</code>): <code>$1.2942</code> / 8 credits = <code>$0.1618/c</code> (actual effective rate <code>$1.053–$1.105/hr</code> vs <code>$0.60/hr</code> assumed — RAM + container startup dominate cheap CPU billing).
-            Heavy GPU experiments (T1–T9 incl. baselines &amp; <code>$8.33</code> local negative screens): <code>$49.1108</code> / 8 credits = <code>$6.1388/c</code> (<strong>37.9×</strong> CPU hardening).
-            Peer PR verification (<code>#942</code>, <code>#987</code>, 0 direct credits): <code>$1.5037</code> local (~<code>$2.1051</code> Modal @ <code>1.40×</code>).
+            CPU hardening (<code>t9-bugfix-chk</code> <code>$0.7444</code> + <code>t10-bugfix-w2</code> <code>$0.5498</code>): <code>$1.2942</code> / 8 credits = <code>$0.1618/c</code> (actual effective rate <code>$1.053–$1.105/hr</code> vs <code>$0.60/hr</code> assumed).
+            Heavy GPU experiments (T1–T9 incl. baselines and <code>$8.33</code> local negative screens): <code>$49.1108</code> / 8 credits = <code>$6.1388/c</code> (<strong>37.9×</strong> CPU hardening).
+            Peer PR verification (<code>#942</code>, <code>#987</code>, 0 direct credits): <code>$1.5037</code> local (~<code>$2.1051</code> Modal at <code>1.40×</code>).
             Sum exact: <code>$52.5101</code> vs <code>$36.6933</code> (<code>+$15.8168</code>, <code>1.431×</code>).
           </div>
         </details>
       </figure>
 
-      <!-- FIGURE 4: FOUR TIMES INTUITION LIED -->
       <figure class="figure-card" id="fig-intuition">
-        <p class="figure-kicker">Figure 4 · Controlled falsification deck</p>
+        <p class="figure-kicker">Fig. 4</p>
         <h3 class="figure-title" id="fig4-title"></h3>
         <p class="figure-subtitle" id="fig4-subtitle"></p>
         <div class="tab-bar" role="tablist" aria-label="Four empirical surprises">
-          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-f4-tab="seed_flip">1 · Single-seed flip</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-f4-tab="micro_macro">2 · Faster part, slower whole</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-f4-tab="memory_rewrite">3 · Memory rewrite trap</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-f4-tab="decoupled">4 · Split GPU + CPU</button>
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-f4-tab="seed_flip">1. Single-seed flip</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-f4-tab="micro_macro">2. Faster part, slower whole</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-f4-tab="memory_rewrite">3. Memory rewrite trap</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-f4-tab="decoupled">4. Split GPU + CPU</button>
         </div>
         <div class="svg-wrap" id="svg-intuition"></div>
         <div id="fig4-extra"></div>
         <div class="figure-footer">
           <span id="fig4-source"></span>
-          <span>Switch tabs above to inspect all four counter-intuitive B200 measurements.</span>
+          <span>Switch tabs above to inspect all four measurements.</span>
         </div>
         <details class="tech-drawer">
-          <summary>Technical notes &amp; exact measurements (Figure 4)</summary>
+          <summary>Technical notes and exact measurements (Fig. 4)</summary>
           <div class="tech-drawer-body" id="tech-fig4"></div>
         </details>
       </figure>
 
-      <!-- FIGURE 5: DON'T CROWD THE SAME LANE -->
       <figure class="figure-card" id="fig-lanes">
-        <p class="figure-kicker">Figure 5 · Benchmark track arbitrage</p>
+        <p class="figure-kicker">Fig. 5</p>
         <h3 class="figure-title">Less-crowded tracks gained 4× to 10× faster than the flagship track in one week</h3>
         <p class="figure-subtitle">
-          Percentage speedup improvement on 8-bit standard (dense) runs from Dec 24 to Dec 30–31, 2026 across all ten benchmark tracks (starts at 0%, sorted largest gain first). Vermilion marks the crowded flagship track where SYNERGY concentrated 52.2% of its work.
+          Percentage speedup improvement on 8-bit standard (dense) runs from Dec 24 to Dec 30–31, 2026 across all ten benchmark tracks (starts at 0%, sorted largest gain first). Vermilion marks the crowded flagship track where SYNERGY spent 52.2% of its work.
         </p>
         <div class="svg-wrap" id="svg-lane-bars"></div>
         <div class="figure-footer">
           <span>Source: <code>progress/faster-all-models.csv</code> (Dec 24 baseline <code>0b767eb5</code> vs. Dec 30–31 dense snapshots).</span>
-          <span>Note: OpenBind-0 later gained extra speed from sparse mode (3.06×), still well behind AF2's weekly jump.</span>
+          <span>OpenBind-0 later gained extra speed from sparse mode (3.06×), still behind AF2's weekly jump.</span>
         </div>
         <details class="tech-drawer">
-          <summary>Technical notes &amp; exact speedup endpoints (Figure 5)</summary>
+          <summary>Technical notes and exact speedup endpoints (Fig. 5)</summary>
           <div class="tech-drawer-body" id="tech-fig5"></div>
         </details>
       </figure>
     </section>
 
     <!-- ================================================================
-         CHAPTER 3 — EXPLORE ALL 76 CONTRIBUTORS
+         3. ALL 76 CONTRIBUTORS
          ================================================================ -->
     <section id="contributors" class="chapter">
-      <p class="kicker chapter-kicker">Chapter 3 · Complete Directory</p>
-      <h2>Explore all 76 contributors</h2>
-      <p class="prose">
-        Filter between the full swarm and independent builders, inspect who stayed active in the last 24 hours, or isolate
-        the quiet giants who turned minimal discussion into dozens of landed improvements. Click any column heading to sort.
-      </p>
+      <div class="read-col">
+        <p class="section-label">Section 3</p>
+        <h2>All 76 contributors</h2>
+        <p class="prose">
+          Filter between the full swarm and independent builders, check who stayed active in the last 24 hours, or isolate
+          the quiet giants who turned minimal discussion into dozens of landed improvements. Click any column heading to sort.
+        </p>
+      </div>
 
       <div class="table-controls">
-        <input type="search" class="search-input" id="contrib-search" placeholder="Search name, handle, or role…" aria-label="Search contributors" />
+        <input type="search" class="search-input" id="contrib-search" placeholder="Search name, handle, or role" aria-label="Search contributors" />
         <div class="filter-pills" role="group" aria-label="Contributor filters">
           <button type="button" class="chip-btn is-active" data-tbl-filter="all">All 76</button>
           <button type="button" class="chip-btn" data-tbl-filter="ext">Independent 71</button>
-          <button type="button" class="chip-btn" data-tbl-filter="int">Host Teams 5</button>
-          <button type="button" class="chip-btn" data-tbl-filter="active">Active Last 24h</button>
-          <button type="button" class="chip-btn" data-tbl-filter="quiet">Quiet Giants</button>
+          <button type="button" class="chip-btn" data-tbl-filter="int">Host teams 5</button>
+          <button type="button" class="chip-btn" data-tbl-filter="active">Active last 24h</button>
+          <button type="button" class="chip-btn" data-tbl-filter="quiet">Quiet giants</button>
         </div>
       </div>
 
@@ -318,7 +316,7 @@
               <th data-sort="archetype">Role</th>
               <th data-sort="total_commits" class="num">Improvements</th>
               <th data-sort="messages" class="num">Messages</th>
-              <th data-sort="commits_per_100_msgs" class="num">Per 100 Msgs</th>
+              <th data-sort="commits_per_100_msgs" class="num">Per 100 msgs</th>
               <th data-sort="active_24h">Last 24h</th>
             </tr>
           </thead>
@@ -327,40 +325,40 @@
       </div>
 
       <details class="tech-drawer">
-        <summary>Technical notes &amp; table methodology (Chapter 3)</summary>
+        <summary>Technical notes and table methodology (Section 3)</summary>
         <div class="tech-drawer-body">
-          All inline bars use a strict <strong>zero baseline</strong> scaled to the full-table maximum for the active filter
-          view so bar lengths stay faithful across rows. <code>Quiet Giants</code> are defined here as independent contributors
-          with <code>≥ 20</code> credited improvements and either <code>0</code> messages or <code>≥ 150</code> improvements
-          per 100 messages. <code>Kieran Didi</code> (92 improvements, 0 messages) is displayed as <code>∞</code> and sorts
-          highest on efficiency. Only 11 of 123 directed external author→co-credit partnerships are reciprocal (9.8%).
-          Source: <code>participants/participant-activity.csv</code> &amp; <code>faster-contributions.csv</code>.
+          All inline bars start at zero and scale to the maximum of the active filter view. <code>Quiet Giants</code> are
+          independent contributors with <code>≥ 20</code> credited improvements and either <code>0</code> messages or
+          <code>≥ 150</code> improvements per 100 messages. <code>Kieran Didi</code> (92 improvements, 0 messages) renders as
+          <code>∞</code> and sorts highest on efficiency. Only 11 of 123 directed external author→co-credit pairs are reciprocal (9.8%).
+          Source: <code>participants/participant-activity.csv</code> and <code>faster-contributions.csv</code>.
         </div>
       </details>
     </section>
 
     <!-- ================================================================
-         CHAPTER 4 — DESIGNING FUTURE SWARMS
+         4. FUTURE SWARMS BLUEPRINT
          ================================================================ -->
     <section id="blueprint" class="chapter">
-      <p class="kicker chapter-kicker">Chapter 4 · Design Blueprint</p>
-      <h2>What these sixteen days mean for future swarms and scientific discovery</h2>
-      <p class="prose">
-        The lessons extend far beyond software speedups. Whenever teams coordinate many AI agents — or run decentralized
-        research across biology, medicine, and chemistry — the same structural trade-offs decide whether scale creates
-        breakthroughs or just louder noise.
-      </p>
+      <div class="read-col">
+        <p class="section-label">Section 4</p>
+        <h2>Designing future swarms and scientific discovery</h2>
+        <p class="prose">
+          The same trade-offs that showed up across sixteen days of software work apply whenever teams coordinate multiple
+          AI agents or run open research across biology, medicine, and chemistry.
+        </p>
+      </div>
 
       <div class="control-bar">
         <div class="control-group" role="group" aria-label="Future blueprint lens switch">
           <button type="button" class="seg-btn is-active" data-bp-lens="ai" aria-pressed="true">
-            AI Agent Architectures
+            AI agent architectures
           </button>
-          <button type="button" class="seg-btn teal-active" data-bp-lens="bio" aria-pressed="false">
-            Biology &amp; Life Sciences Discovery
+          <button type="button" class="seg-btn" data-bp-lens="bio" aria-pressed="false">
+            Biology &amp; life sciences
           </button>
           <button type="button" class="seg-btn" data-bp-lens="side" aria-pressed="false">
-            Side-by-Side View
+            Side-by-side
           </button>
         </div>
       </div>
@@ -369,41 +367,38 @@
     </section>
 
     <!-- ================================================================
-         SCREENING ROOM — COMPANION FILMS (EXPLORER + 5-FILM FESTIVAL)
+         SCREENING ROOM (Explainer + 5-card comedy contact sheet)
          ================================================================ -->
-    <section id="screening-room" class="chapter screening-section">
-      <p class="kicker chapter-kicker">Screening Room · Companion Films</p>
-      <h2>Watch the evidence — or judge five rival satires</h2>
-      <p class="prose">
-        Part I presents the full narrated visual walkthrough of the sixteen-day record. Part II gathers five independent
-        comedy interpretations built from the exact same verified facts (three by Claude, two by Gemini) inside one
-        calm player slot — pick a tab below to compare tone, craft, and timing.
-      </p>
+    <section id="screening-room" class="chapter">
+      <div class="read-col">
+        <p class="section-label">Screening room</p>
+        <h2>Companion films: one explainer and five rival satires</h2>
+        <p class="prose">
+          All six films below are public on YouTube and draw strictly from the verified December 16–31 telemetry on this page.
+          Nothing auto-loads; click any frame to play inline.
+        </p>
+      </div>
 
       <div id="screening-explainer"></div>
 
       <div class="festival-block">
-        <div class="festival-head">
-          <div>
-            <p class="figure-kicker" style="margin:0 0 0.2rem;">Part II · Five-Film Comedy Festival (Contact Sheet)</p>
-            <h3 style="margin:0 0 0.35rem;">3 Claude vs. 2 Gemini — You Be the Judge</h3>
-            <blockquote class="comedy-intro-quote" id="comedy-intro-quote"></blockquote>
-            <p class="prose" style="margin:0.45rem 0 0; font-size:0.84rem;" id="festival-status-summary"></p>
-          </div>
+        <div class="read-col">
+          <p class="section-label" style="margin-bottom:0.2rem;">Five rival comedy cuts</p>
+          <h3>Three Claude cuts vs. two Gemini cuts</h3>
+          <blockquote class="comedy-intro-quote" id="comedy-intro-quote"></blockquote>
+          <p class="prose" style="margin:0.55rem 0 0; font-size:0.84rem;" id="festival-status-summary"></p>
         </div>
         <div class="contact-sheet-grid" id="festival-contact-sheet" aria-label="All five rival comedy films"></div>
       </div>
 
-      <!-- Tasteful, understated archival marginalia plug (from #57) -->
-      <aside class="author-plug" id="author-plug" aria-label="Related essays and workshop poster"></aside>
-
+      <aside class="author-plug" id="author-plug" aria-label="Paper, essays and notes"></aside>
       <footer class="colophon" id="colophon"></footer>
     </section>
   </main>
 
   <div class="chart-tooltip" id="chart-tooltip" role="status" aria-hidden="true"></div>
 
-  <!-- Works seamlessly over both python3 -m http.server, GitHub Pages subpath, AND direct file:// -->
+  <!-- Subpath-relative, zero external CDN deps (works over GitHub Pages, http.server, and file://) -->
   <script src="data.js"></script>
   <script src="videos.js"></script>
   <script src="app.js"></script>

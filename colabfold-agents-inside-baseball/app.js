@@ -1594,22 +1594,37 @@
       const ul = h("ul", { class: "author-plug-links" });
       for (const link of plugItems) {
         const isPaper = String(link.url || "").includes("agenticls.github.io");
+        const primaryHref = isPaper
+          ? "./assets/160_Patients_Are_Waiting_From_Swarms_to_Synergy.pdf"
+          : link.url;
         ul.appendChild(
           h("li", null, [
             link.kind ? h("span", { class: "author-plug-kind" }, link.kind) : null,
-            h("a", { href: link.url, target: "_blank", rel: "noopener noreferrer" }, link.title),
+            h("a", { href: primaryHref, target: "_blank", rel: "noopener noreferrer" }, link.title),
             isPaper
-              ? h("span", { style: "display:block; margin-top:0.2rem;" }, [
+              ? h("span", { style: "display:block; margin-top:0.2rem; font-size:0.78rem;" }, [
                   h(
                     "a",
                     {
                       href: "./assets/160_Patients_Are_Waiting_From_Swarms_to_Synergy.pdf",
                       target: "_blank",
                       rel: "noopener noreferrer",
-                      style: "color:#0D7377; font-size:0.78rem; font-weight:700;",
+                      style: "color:#0D7377; font-weight:700;",
                     },
-                    "Paper #160 (PDF) ↗ · AgenticLS Workshop @ NeurIPS 2026, Sydney"
+                    "Paper #160 (PDF) ↗"
                   ),
+                  " · ",
+                  h(
+                    "a",
+                    {
+                      href: "https://agenticls.github.io/",
+                      target: "_blank",
+                      rel: "noopener noreferrer",
+                      style: "color:#0F2942;",
+                    },
+                    "agenticls.github.io"
+                  ),
+                  " (AgenticLS Workshop @ NeurIPS 2026, Sydney)",
                 ])
               : null,
             link.subtitle ? h("span", { class: "author-plug-note", style: "font-weight:600; color:#17191C;" }, link.subtitle) : null,

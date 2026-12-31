@@ -1773,6 +1773,37 @@
     return wrap;
   }
 
+  function renderFeaturedPick() {
+    const host = document.getElementById("featured-pick-mount");
+    if (!host || !VIDEOS) return;
+    host.innerHTML = "";
+    const pick = (VIDEOS.comedy_festival || []).find((f) => f.featured && f.id);
+    if (!pick) return;
+
+    host.appendChild(
+      h("aside", { class: "featured-band" }, [
+        buildVideoFacade({
+          ...pick,
+          title: "Swarms in the Wild: A Field Study (with Exhibits)",
+          format: "Featured Pick · Audubon Satire",
+        }),
+        h("div", null, [
+          h("p", { class: "featured-band-kicker" }, "Featured Pick · Claude (Opus 5.5) · 4:49"),
+          h("h2", { class: "featured-band-title" }, "Swarms in the Wild: A Field Study (with Exhibits)"),
+          h(
+            "p",
+            { class: "featured-band-copy" },
+            "A deadpan vintage Audubon natural-history study comparing OpenAI's poetry-writing EIM-1 flock against ColabFold's 76-agent burrow. Authored completely blind by Claude Opus 5.5 — every number audited verbatim against the telemetry below."
+          ),
+          h("div", { class: "featured-band-actions" }, [
+            h("a", { class: "yt-ext-link", href: pick.url, target: "_blank", rel: "noopener noreferrer" }, "Open on YouTube ↗"),
+            h("a", { class: "hero-film-link", href: "#screening-room" }, "See all 5 rival Claude vs. Gemini cuts + 9-min explainer ↓"),
+          ]),
+        ]),
+      ])
+    );
+  }
+
   function renderScreeningRoom() {
     const expHost = document.getElementById("screening-explainer");
     const sheet = document.getElementById("festival-contact-sheet");
@@ -1842,6 +1873,7 @@
       sheet.appendChild(
         h("article", { class: `film-card ${isGemini ? "is-gemini" : ""}` }, [
           h("div", { class: "film-meta-row", style: "margin-bottom:0;" }, [
+            f.featured ? h("span", { class: "featured-badge" }, "Featured Pick") : null,
             h("span", { class: `status-badge ${isLive ? "is-live" : ""}` }, [
               h("span", { class: `status-dot ${isLive ? "is-live" : ""}` }),
               f.status_label || (isLive ? "Live" : "In final QA"),
@@ -1882,6 +1914,7 @@
     renderLaneBars();
     renderContributorTable();
     renderBlueprint();
+    renderFeaturedPick();
     renderScreeningRoom();
     initKineticObserver();
   }

@@ -51,8 +51,9 @@ window.SWARM_VIDEOS = {
     },
     {
       "slot": "claude-3",
+      "featured": true,
       "tab_label": "Swarms in the Wild",
-      "model_group": "Claude",
+      "model_group": "Claude (Opus 5.5)",
       "genre": "Audubon Field Study × Peer Review",
       "title": "Claude — Swarms in the Wild (Audubon Field Study)",
       "id": "LBmuuX-Cmow",

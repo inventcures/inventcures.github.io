@@ -420,6 +420,7 @@
           stroke: s.color,
           "stroke-width": s.dashed ? 1.7 : 2.3,
           "stroke-dasharray": s.dashed ? "4 3" : null,
+          class: s.dashed ? "" : "kinetic-line",
         })
       );
 
@@ -1031,7 +1032,7 @@
         );
       } else {
         const bw = xA(s.usd_per_commit) - xA(0);
-        const bar = el("rect", { x: xA(0), y: cy - bh / 2, width: Math.max(3, bw), height: bh, fill: col });
+        const bar = el("rect", { x: xA(0), y: cy - bh / 2, width: Math.max(3, bw), height: bh, fill: col, class: "kinetic-bar" });
         bindTip(bar, s.label, [
           ["Actual Modal spend", fmtUsd(s.modal_usd)],
           ["Local log estimate", fmtUsd(s.local_usd)],
@@ -1385,6 +1386,7 @@
         width: Math.max(2, xAt(t.gain_pct) - xAt(0)),
         height: 16,
         fill: col,
+        class: "kinetic-bar",
       });
       bindTip(bar, t.model, [
         ["Weekly gain", `+${t.gain_pct.toFixed(1)}%`],
@@ -1909,6 +1911,54 @@
     renderContributorTable();
     renderBlueprint();
     renderScreeningRoom();
+    initKineticObserver();
+  }
+
+  /* Lightweight scroll-in line-draw & bar-grow (prefers-reduced-motion safe) */
+  function initKineticObserver() {
+    if (
+      window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return;
+    }
+    if (!("IntersectionObserver" in window)) return;
+
+    document.querySelectorAll("path.kinetic-line").forEach((path) => {
+      try {
+        const len = path.getTotalLength();
+        if (len > 0) {
+          path.style.strokeDasharray = String(len);
+          path.style.strokeDashoffset = String(len);
+          path.dataset.len = String(len);
+        }
+      } catch (_) {}
+    });
+    document.querySelectorAll("rect.kinetic-bar").forEach((r) => {
+      r.classList.add("is-pre");
+    });
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const card = entry.target;
+          card.querySelectorAll("path.kinetic-line").forEach((path) => {
+            path.style.strokeDashoffset = "0";
+          });
+          card.querySelectorAll("rect.kinetic-bar").forEach((r) => {
+            r.classList.remove("is-pre");
+          });
+          io.unobserve(card);
+        }
+      },
+      { threshold: 0.15 }
+    );
+    document.querySelectorAll(".figure-card").forEach((card) => {
+      if (card.querySelector("path.kinetic-line, rect.kinetic-bar")) {
+        io.observe(card);
+      }
+    });
   }
 
   if (document.readyState === "loading") {

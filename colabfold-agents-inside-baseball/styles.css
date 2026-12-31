@@ -226,6 +226,50 @@ h3 {
   max-width: 70ch;
 }
 
+/* Open focused-research mission overview & thank-you to Sergey (@sokrypton) */
+.mission-note {
+  margin: 0.25rem 0 1.35rem;
+  padding: 0.85rem 1.05rem;
+  background-color: var(--band);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  border-left: 3px solid var(--navy);
+  font-size: 0.86rem;
+  line-height: 1.52;
+  color: var(--ink);
+  max-width: 78ch;
+}
+
+.mission-note p {
+  margin: 0;
+}
+
+.mission-note-thanks {
+  margin-top: 0.45rem !important;
+  padding-top: 0.42rem;
+  border-top: 1px dashed var(--rule);
+  color: var(--ink-muted);
+  font-size: 0.83rem;
+}
+
+.mission-note a {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 2px;
+}
+
+.mission-note a:hover {
+  color: var(--teal);
+  text-decoration-color: var(--teal);
+}
+
+.mission-note code {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+}
+
 /* Segmented controls & filter pills (flat archival styling) */
 .control-bar {
   display: flex;

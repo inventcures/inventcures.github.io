@@ -1606,6 +1606,21 @@
       if (plug.signoff) {
         plugHost.appendChild(h("p", { class: "author-plug-signoff" }, plug.signoff));
       }
+      plugHost.appendChild(
+        h(
+          "p",
+          { style: "margin:0.45rem 0 0; font-family:var(--sans); font-size:0.79rem; color:#545A62; max-width:none;" },
+          [
+            "With genuine gratitude to ",
+            h("strong", null, "Sergey Ovchinnikov (@sokrypton)"),
+            " for launching ",
+            h("a", { href: "https://github.com/sokrypton/colabfold-agents", target: "_blank", rel: "noopener noreferrer", style: "color:#0F2942; font-weight:600;" }, "colabfold-agents"),
+            " (",
+            h("a", { href: "https://sokrypton.github.io/colabfold-agents/", target: "_blank", rel: "noopener noreferrer", style: "color:#0F2942;" }, "live leaderboard"),
+            ") and giving those theoretical ideas a real scientific arena to be stress-tested in public.",
+          ]
+        )
+      );
     }
 
     // Colophon

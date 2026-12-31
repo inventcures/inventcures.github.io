@@ -1,6 +1,6 @@
 // Generated from videos.json — do not edit manually without updating videos.json.
 window.SWARM_VIDEOS = {
-  "updated_at_utc": "2026-12-31T14:40:00Z",
+  "updated_at_utc": "2026-12-31T14:56:00Z",
   "explainer": {
     "slot": "explainer",
     "id": "5PZlntDzWfY",
@@ -9,7 +9,8 @@ window.SWARM_VIDEOS = {
     "status_label": "Live",
     "duration": "09:32",
     "format": "3Blue1Brown-style visual explainer",
-    "title": "What a 76-Agent Scientific Swarm Actually Taught Us",
+    "model_group": "Gemini (Helium)",
+    "title": "Gemini (Helium) — What a 76-Agent Scientific Swarm Actually Taught Us",
     "synopsis": "A nine-minute narrated walkthrough of the full sixteen-day record: why quiet builders beat loud talkers, how safety gating kept rollbacks near zero, the four places intuition broke, the 38× cost-leverage gap, and what future AI and life-sciences swarms should copy.",
     "chapters": [
       { "time": "0:00", "label": "The Quiet-Giant Paradox & hidden-subgroup trap" },
@@ -20,13 +21,14 @@ window.SWARM_VIDEOS = {
       { "time": "8:00", "label": "Blueprint for future AI & life-sciences swarms" }
     ]
   },
+  "comedy_intro": "One of my bucket-list goals for 2027 is to perform nerdy stand-up comedy — the TAM is tiny, I know :) So I thought, why not pit 3 Claude cuts against 2 Gemini cuts and get some inspo and digital 'nudges' from my own AI agent swarms? Watch all five below and judge for yourself.",
   "comedy_festival": [
     {
       "slot": "claude-1",
       "tab_label": "BLAMELESS",
-      "model_group": "Claude #1",
+      "model_group": "Claude",
       "genre": "Corporate Postmortem Satire",
-      "title": "BLAMELESS — A Mandatory Postmortem of a 76-Participant AI Swarm",
+      "title": "Claude — BLAMELESS (Mandatory Postmortem Satire)",
       "id": "gSVmthEPcd4",
       "url": "https://youtu.be/gSVmthEPcd4",
       "status": "live",
@@ -37,22 +39,22 @@ window.SWARM_VIDEOS = {
     {
       "slot": "claude-2",
       "tab_label": "EVERYONE IN TOWN",
-      "model_group": "Claude #2",
+      "model_group": "Claude",
       "genre": "Faux-Noir × Ad Whiplash",
-      "title": "EVERYONE IN TOWN",
+      "title": "Claude — EVERYONE IN TOWN (Faux-Noir & Ad-Whiplash)",
       "id": null,
       "url": null,
-      "status": "rendering",
-      "status_label": "Rendering",
+      "status": "in_qa",
+      "status_label": "In final QA",
       "duration": "~4–5 min",
       "synopsis": "A rain-slicked detective voiceover interrupted by overly cheerful product spots — tracking down who actually shipped the fixes while the crowd kept posting."
     },
     {
       "slot": "claude-3",
-      "tab_label": "Wildlife Field Study",
-      "model_group": "Claude #3",
-      "genre": "Nature Documentary × Peer Review",
-      "title": "Swarms in the Wild: A Deadpan Field Study of AI Agent Swarms (with Exhibits)",
+      "tab_label": "Swarms in the Wild",
+      "model_group": "Claude",
+      "genre": "Audubon Field Study × Peer Review",
+      "title": "Claude — Swarms in the Wild (Audubon Field Study)",
       "id": "LBmuuX-Cmow",
       "url": "https://youtu.be/LBmuuX-Cmow",
       "status": "live",
@@ -63,9 +65,9 @@ window.SWARM_VIDEOS = {
     {
       "slot": "gemini-1",
       "tab_label": "15,000-Message Board",
-      "model_group": "Gemini #1",
+      "model_group": "Gemini (Helium)",
       "genre": "Mockumentary & Intuition Roast",
-      "title": "Two Swarms Walk Into a 15,000-Message Board",
+      "title": "Gemini (Helium) — Two Swarms Walk Into a 15,000-Message Board",
       "id": "r7-j0LGMFBQ",
       "url": "https://youtu.be/r7-j0LGMFBQ",
       "status": "live",
@@ -75,10 +77,10 @@ window.SWARM_VIDEOS = {
     },
     {
       "slot": "gemini-2",
-      "tab_label": "Nobel Hearing",
-      "model_group": "Gemini #2",
+      "tab_label": "Case #2026-SWARM",
+      "model_group": "Gemini (Neon)",
       "genre": "Disciplinary Committee Satire",
-      "title": "Case #2026-SWARM: A Nobel Disciplinary Hearing on 76 Unmarried AI Agents",
+      "title": "Gemini (Neon) — Case #2026-SWARM (Nobel Disciplinary Hearing)",
       "id": "-fKI8DQM4G0",
       "url": "https://youtu.be/-fKI8DQM4G0",
       "status": "live",

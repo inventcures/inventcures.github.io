@@ -1775,10 +1775,10 @@
 
   function renderScreeningRoom() {
     const expHost = document.getElementById("screening-explainer");
-    const tabBar = document.getElementById("film-tab-bar");
-    const theater = document.getElementById("festival-theater");
+    const sheet = document.getElementById("festival-contact-sheet");
     const summaryEl = document.getElementById("festival-status-summary");
-    if (!expHost || !tabBar || !theater || !VIDEOS) return;
+    const quoteEl = document.getElementById("comedy-intro-quote");
+    if (!expHost || !sheet || !VIDEOS) return;
 
     // Part I: Feature Visual Explainer
     expHost.innerHTML = "";
@@ -1812,83 +1812,55 @@
       );
     }
 
-    // Part II: 5-Film Comedy Festival (one unified theater slot)
+    // Part II: 5-Card Archival Screening Contact Sheet (ALL 5 visible right on homepage!)
+    if (quoteEl && VIDEOS.comedy_intro) {
+      quoteEl.textContent = VIDEOS.comedy_intro;
+    }
     const films = VIDEOS.comedy_festival || [];
     const liveCount = films.filter((f) => f.status === "live" && f.id).length;
     if (summaryEl) {
-      summaryEl.textContent =
-        liveCount === 0
-          ? "0 of 5 cuts live yet — rendering and quality checks are underway. Live cuts appear automatically in this slot."
-          : `${liveCount} of ${films.length} cuts live now — click any tab to switch the screening slot.`;
+      summaryEl.textContent = `${liveCount} of ${films.length} comedy cuts live now (click any card to play inline — zero auto-loading iframes).`;
     }
 
-    tabBar.innerHTML = "";
+    sheet.innerHTML = "";
     for (const f of films) {
       const isLive = f.status === "live" && Boolean(f.id);
-      const isActive = f.slot === state.activeFilmSlot;
-      tabBar.appendChild(
-        h(
-          "button",
-          {
-            type: "button",
-            role: "tab",
-            "aria-selected": String(isActive),
-            class: `film-tab-btn ${isActive ? "is-active" : ""} ${isLive ? "is-live" : ""}`,
-            onclick: () => {
-              state.activeFilmSlot = f.slot;
-              renderScreeningRoom();
-            },
-          },
-          [
-            h("span", { class: "film-tab-top" }, [
+      const isGemini = String(f.model_group || "").toLowerCase().includes("gemini");
+
+      const media = isLive
+        ? buildVideoFacade(f)
+        : h("div", { class: "pending-slate" }, [
+            h("span", { class: "status-badge" }, [h("span", { class: "status-dot" }), f.status_label || "In final QA"]),
+            h("p", { class: "pending-slate-title" }, f.tab_label || f.title),
+            h(
+              "p",
+              { class: "pending-slate-note" },
+              "Cut in final audio/visual quality review — switches automatically to click-to-play once published."
+            ),
+          ]);
+
+      sheet.appendChild(
+        h("article", { class: `film-card ${isGemini ? "is-gemini" : ""}` }, [
+          h("div", { class: "film-meta-row", style: "margin-bottom:0;" }, [
+            h("span", { class: `status-badge ${isLive ? "is-live" : ""}` }, [
               h("span", { class: `status-dot ${isLive ? "is-live" : ""}` }),
-              f.model_group,
+              f.status_label || (isLive ? "Live" : "In final QA"),
             ]),
-            h("span", { class: "film-tab-name" }, f.tab_label || f.title),
-            h("span", { class: "film-tab-state" }, `${f.status_label || (isLive ? "Live" : "Pending")}${f.duration ? ` · ${f.duration}` : ""}`),
-          ]
-        )
+            h("span", null, f.model_group || ""),
+            f.duration ? h("span", { class: "num" }, f.duration) : null,
+          ]),
+          media,
+          h("h4", { class: "film-card-title" }, f.title),
+          h("p", { class: "film-card-synopsis" }, f.synopsis),
+          h("div", { class: "film-card-foot" }, [
+            h("span", null, f.genre || ""),
+            isLive
+              ? h("a", { class: "yt-ext-link", href: f.url, target: "_blank", rel: "noopener noreferrer" }, "Open on YouTube ↗")
+              : h("span", null, "Pending public upload"),
+          ]),
+        ])
       );
     }
-
-    const active = films.find((f) => f.slot === state.activeFilmSlot) || films[0];
-    theater.innerHTML = "";
-    if (!active) return;
-
-    const isLive = active.status === "live" && Boolean(active.id);
-    const leftSlot = isLive
-      ? buildVideoFacade(active)
-      : h("div", { class: "pending-slate" }, [
-          h("span", { class: "status-badge" }, [h("span", { class: "status-dot" }), active.status_label || "Rendering"]),
-          h("p", { class: "pending-slate-title" }, active.title),
-          h(
-            "p",
-            { class: "pending-slate-note" },
-            active.status === "in_qa"
-              ? "Cut completed and currently under independent audio, visual, and factual quality review before public upload."
-              : "This independent satire cut is currently in production and will switch to click-to-play once published."
-          ),
-        ]);
-
-    const rightMeta = h("div", { class: "film-meta-col" }, [
-      h("div", { class: "film-meta-row" }, [
-        h("span", { class: `status-badge ${isLive ? "is-live" : ""}` }, [
-          h("span", { class: `status-dot ${isLive ? "is-live" : ""}` }),
-          active.status_label || (isLive ? "Live" : "Pending"),
-        ]),
-        h("span", null, active.model_group),
-        h("span", null, active.genre || ""),
-        active.duration ? h("span", { class: "num" }, active.duration) : null,
-      ]),
-      h("h3", null, active.title),
-      h("p", { class: "prose", style: "font-size:0.9rem; margin:0 0 0.85rem;" }, active.synopsis),
-      isLive
-        ? h("a", { class: "yt-ext-link", href: active.url, target: "_blank", rel: "noopener noreferrer" }, "Open on YouTube ↗")
-        : h("span", { style: "font-size:0.8rem; color:#545A62;" }, "Direct YouTube link will appear automatically once public."),
-    ]);
-
-    theater.appendChild(leftSlot);
-    theater.appendChild(rightMeta);
   }
 
   function init() {

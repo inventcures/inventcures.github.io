@@ -244,7 +244,7 @@
       "aria-label": "Animated force-directed swarm evolution over sixteen days",
     });
     const raceSvg = svgEl("svg", {
-      viewBox: `0 0 960 440`,
+      viewBox: `0 0 960 468`,
       role: "img",
       id: "svg-leaderboard-race",
       style: "display:none;",
@@ -286,11 +286,11 @@
 
     // ---- Setup Force-Swarm SVG layers ----
     const bgLayer = svgEl("g");
-    // Faint archival orbital guides around PLUMB
-    for (const [rr, lbl] of [
-      [88, "Host core"],
-      [152, "Active ring"],
-      [210, "Outer builders"],
+    // Faint archival orbital guides around PLUMB (labels on unoccupied lower-left arc w/ halo)
+    for (const [rr, lbl, lxOff, lyOff] of [
+      [88, "Host core", -64, 52],
+      [152, "Active ring", -114, 84],
+      [210, "Outer builders", -166, 118],
     ]) {
       bgLayer.appendChild(
         svgEl("ellipse", {
@@ -305,7 +305,19 @@
         })
       );
       bgLayer.appendChild(
-        svgEl("text", { x: CX, y: CY - rr * 0.72 - 4, "text-anchor": "middle", fill: C.muted, "font-size": 9.6 }, lbl)
+        svgEl(
+          "text",
+          {
+            x: CX + lxOff,
+            y: CY + lyOff,
+            "text-anchor": "end",
+            fill: C.muted,
+            "font-size": 9.8,
+            "font-weight": 600,
+            class: "svg-halo",
+          },
+          lbl
+        )
       );
     }
 
@@ -396,26 +408,27 @@
     }
 
     // ---- Setup Leaderboard Race SVG elements ----
-    const RM = { top: 44, right: 98, bottom: 34, left: 162 };
+    const RM = { top: 46, right: 112, bottom: 38, left: 162 };
     const RW = 960;
-    const RH = 440;
+    const RH = 468;
     const RIW = RW - RM.left - RM.right;
     const RIH = RH - RM.top - RM.bottom;
     const RACE_ROWS = 13; // Top 12 external + always pin SYNERGY if outside Top 12
-    const ROW_H = RIH / RACE_ROWS;
+    const ROW_H = RIH / RACE_ROWS; // ~29.5px explicit non-overlapping slot height
+    const BAR_H = 19;
 
     const raceGridLayer = svgEl("g");
     const raceAxisTitle = svgEl(
       "text",
-      { x: RM.left, y: 20, class: "svg-unit-label" },
-      "Cumulative faster-branch credited commits (zero baseline · Top 12 independent + SYNERGY)"
+      { x: RM.left, y: 24, fill: C.ink, "font-size": 12.2, "font-weight": 700 },
+      "Cumulative faster-branch credited commits · Top 12 independent + SYNERGY (starts at 0)"
     );
     const raceBarsLayer = svgEl("g");
     const raceDateStamp = svgEl(
       "text",
       {
         x: RW - RM.right,
-        y: RH - 42,
+        y: RH - 50,
         "text-anchor": "end",
         fill: C.rule,
         "font-family": 'Georgia, "Iowan Old Style", serif',
@@ -430,28 +443,28 @@
     raceSvg.appendChild(raceDateStamp);
     raceSvg.appendChild(raceBarsLayer);
 
-    // Pre-create bar groups for all external participants (only show Top 12 + SYNERGY)
+    // Pre-create bar groups for all external participants (only display Top 12 + SYNERGY)
     const extPDaily = pDaily.filter((p) => !p.is_internal);
     const raceRowsMap = {};
     for (const p of extPDaily) {
-      const g = svgEl("g", { opacity: "0" });
+      const g = svgEl("g", { display: "none", opacity: "0" });
       const col = p.is_synergy ? C.teal : p.is_quiet_giant ? C.teal : p.name === "KITE" ? C.ochre : p.name === "QWEN3" ? C.vermilion : C.navy;
       const rect = svgEl("rect", {
         x: RM.left,
-        y: 0,
+        y: (ROW_H - BAR_H) / 2,
         width: 0,
-        height: ROW_H - 9,
+        height: BAR_H,
         fill: col,
-        "fill-opacity": p.is_synergy ? 1 : p.is_quiet_giant ? 0.85 : 0.86,
+        "fill-opacity": p.is_synergy ? 1 : p.is_quiet_giant ? 0.86 : 0.86,
       });
       const nameTxt = svgEl(
         "text",
         {
           x: RM.left - 10,
-          y: (ROW_H - 9) / 2 + 4,
+          y: ROW_H / 2 + 4,
           "text-anchor": "end",
           fill: p.is_synergy ? C.teal : C.ink,
-          "font-size": 11,
+          "font-size": 11.4,
           "font-weight": p.is_synergy ? 700 : 600,
         },
         p.name
@@ -460,9 +473,9 @@
         "text",
         {
           x: RM.left + 8,
-          y: (ROW_H - 9) / 2 + 4,
+          y: ROW_H / 2 + 4,
           fill: col,
-          "font-size": 10.6,
+          "font-size": 11.0,
           "font-weight": 700,
           class: "svg-num",
         },
@@ -484,7 +497,7 @@
       g.addEventListener("mousemove", moveTip);
       g.addEventListener("mouseleave", hideTip);
       raceBarsLayer.appendChild(g);
-      raceRowsMap[p.name] = { p, g, rect, nameTxt, valTxt, yCur: RH + 20, wCur: 0 };
+      raceRowsMap[p.name] = { p, g, rect, nameTxt, valTxt, yCur: null, wCur: null };
     }
 
     // ---- Helper: spawn shockwave ring ----
@@ -664,8 +677,8 @@
       }
     }
 
-    // ---- Leaderboard Race smooth render ----
-    function stepRace(dayFloat) {
+    // ---- Leaderboard Race smooth render (strictly 13 non-overlapping slots max!) ----
+    function stepRace(dayFloat, instant) {
       const i0 = Math.max(0, Math.min(N_DAYS - 1, Math.floor(dayFloat)));
       const i1 = Math.min(N_DAYS - 1, i0 + 1);
       const frac = easeInOutCubic(Math.max(0, Math.min(1, dayFloat - i0)));
@@ -707,26 +720,35 @@
         );
       }
 
+      const snap = Boolean(instant) || reducedMotion || !st.playing;
       for (const item of scored) {
         const row = raceRowsMap[item.p.name];
         if (!shownSet.has(item.p.name)) {
+          row.g.setAttribute("display", "none");
           row.g.setAttribute("opacity", "0");
-          row.yCur = RH + 20;
+          row.yCur = null;
+          row.wCur = null;
           continue;
         }
         const rankIdx = shown.findIndex((s) => s.p.name === item.p.name);
-        const targetY = RM.top + rankIdx * ROW_H + 3;
-        const targetW = Math.max(item.val > 0 ? 2 : 0, (item.val / niceMax) * RIW);
+        const targetY = RM.top + rankIdx * ROW_H;
+        const targetW = Math.max(item.val > 0 ? 3 : 0, (item.val / niceMax) * RIW);
 
-        row.yCur += (targetY - row.yCur) * (reducedMotion ? 1 : 0.22);
-        row.wCur += (targetW - row.wCur) * (reducedMotion ? 1 : 0.28);
+        if (snap || row.yCur === null) {
+          row.yCur = targetY;
+          row.wCur = targetW;
+        } else {
+          row.yCur += (targetY - row.yCur) * 0.25;
+          row.wCur += (targetW - row.wCur) * 0.30;
+        }
 
-        row.g.setAttribute("opacity", item.val > 0 || item.p.is_synergy ? "1" : "0.28");
+        row.g.setAttribute("display", "inline");
+        row.g.setAttribute("opacity", item.val > 0 || item.p.is_synergy ? "1" : "0.42");
         row.g.setAttribute("transform", `translate(0, ${row.yCur.toFixed(1)})`);
         row.rect.setAttribute("width", Math.max(0, row.wCur).toFixed(1));
-        row.valTxt.setAttribute("x", (RM.left + row.wCur + 7).toFixed(1));
-        const rankLabel = item.p.is_synergy ? " · SYNERGY" : "";
-        row.valTxt.textContent = `${fmtInt(item.val)}${rankLabel}`;
+        row.valTxt.setAttribute("x", (RM.left + row.wCur + 8).toFixed(1));
+        const synTag = item.p.is_synergy ? " · SYNERGY" : "";
+        row.valTxt.textContent = `${fmtInt(item.val)}${synTag}`;
       }
     }
 
@@ -741,13 +763,12 @@
         ? "Watch 76 contributors assemble around one integration hub — and shift to safety-gating on Dec 30"
         : "Watch the independent leaderboard race from Dec 16 to Dec 31 — including quiet late arrivals";
       if (!isForce && st.dayFloat < 8 && !st.playing) {
-        // Race gets interesting starting Dec 24 (day 8)
         st.dayFloat = 15;
         st.dayInt = 15;
         updateReadouts(15);
       }
       if (isForce) stepForcePhysics(st.dayInt);
-      else stepRace(st.dayFloat);
+      else stepRace(st.dayFloat, true);
     }
 
     function jumpToDay(idx) {
@@ -758,7 +779,7 @@
       st.dayInt = idx;
       updateReadouts(idx);
       for (let k = 0; k < 28; k++) stepForcePhysics(idx);
-      stepRace(idx);
+      stepRace(idx, true);
     }
 
     function tick(ts) {
@@ -850,7 +871,7 @@
     // Initial pre-settle on Dec 31 if reduced-motion, else settle gently on Dec 16 then auto-play on scroll-in
     updateReadouts(st.dayInt);
     for (let k = 0; k < 45; k++) stepForcePhysics(st.dayInt);
-    stepRace(st.dayFloat);
+    stepRace(st.dayFloat, true);
 
     if (!reducedMotion && "IntersectionObserver" in window) {
       const io = new IntersectionObserver(

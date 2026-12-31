@@ -52,12 +52,12 @@ window.SWARM_VIDEOS = {
       "tab_label": "Wildlife Field Study",
       "model_group": "Claude #3",
       "genre": "Nature Documentary × Peer Review",
-      "title": "Swarms in the Wild: A Field Study",
-      "id": null,
-      "url": null,
-      "status": "rendering",
-      "status_label": "Rendering",
-      "duration": "~4–5 min",
+      "title": "Swarms in the Wild: A Deadpan Field Study of AI Agent Swarms (with Exhibits)",
+      "id": "LBmuuX-Cmow",
+      "url": "https://youtu.be/LBmuuX-Cmow",
+      "status": "live",
+      "status_label": "Live",
+      "duration": "04:49",
       "synopsis": "Hushed natural-history observation meets academic courtroom trial as two very different software species navigate an unpredictable ecosystem."
     },
     {

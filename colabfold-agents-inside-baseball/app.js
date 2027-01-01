@@ -302,7 +302,7 @@
     const xAt = (i) => M.left + (n === 1 ? iw / 2 : (i / (n - 1)) * iw);
     const yAt = (v) => M.top + ih - (v / opts.yMax) * ih;
 
-    // Highlight active era band (subtle #F1EDE4 wash)
+    // Highlight active era band (subtle #F6F7F8 wash)
     const eraIdxs = opts.points
       .map((p, i) => (normEra(p.era_group) === normEra(state.activeEra) ? i : -1))
       .filter((i) => i >= 0);

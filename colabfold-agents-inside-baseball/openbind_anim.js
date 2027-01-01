@@ -279,13 +279,14 @@
     // TAB 1: Breaking the 3.25× barrier (Commit Frontier + Sparse Lift)
     // =====================================================================
     function renderFrontierTab() {
+      panelHost.innerHTML = "";
       let series = getActiveSeries();
       const maxIdx = series.length - 1;
       if (st.fCursor > maxIdx) st.fCursor = maxIdx;
 
       const W = 940;
-      const H = 370;
-      const M = { top: 44, right: 112, bottom: 44, left: 48 };
+      const H = 378;
+      const M = { top: 54, right: 112, bottom: 44, left: 48 };
       const PW = W - M.left - M.right;
       const PH = H - M.top - M.bottom;
 
@@ -479,12 +480,15 @@
               "stroke-dasharray": "2 3",
             })
           );
+          // Stagger "OB-0 · 3 rec." up onto upper tier so zero overlap with "OB-0 · 10 rec."
+          const isOb3 = pm.phase === "OpenBind-0 · 3 recycles";
           svg.appendChild(
             svgEl(
               "text",
               {
-                x: x + 4,
-                y: M.top - 7,
+                x: isOb3 ? x + 2 : x + 4,
+                y: isOb3 ? M.top - 21 : M.top - 7,
+                "text-anchor": "start",
                 class: "svg-muted-label svg-halo",
               },
               pm.phase_short
@@ -848,19 +852,33 @@
         } else if (pt.sparse_saved_pct_8 !== null) {
           callout.className = "theater-callout";
           callout.innerHTML =
-            "<strong>Sparse attention lift (" +
+            "<strong>" +
+            (cur === maxIdx ? "Latest " : "Sparse lift at ") +
             pt.commit +
-            "):</strong> skipping near-zero attention blocks cut runtime another <strong>" +
+            ":</strong> " +
+            pt.speedup_8.toFixed(3) +
+            "× (8-bit) / " +
+            pt.speedup_16.toFixed(3) +
+            "× (16-bit) — sparse attention saved <strong>" +
             pt.sparse_saved_pct_8.toFixed(1) +
-            "%</strong> (dense " +
+            "%</strong> vs. dense (" +
             pt.dense_8.toFixed(2) +
-            "× → sparse " +
+            "× → " +
             pt.speedup_8.toFixed(2) +
-            "×).";
+            "×)." +
+            (cur === maxIdx
+              ? " All-time peaks: <strong>3.659×</strong> (C367) and <strong>2.691×</strong> (C368)."
+              : "");
         } else if (cur === maxIdx) {
           callout.className = "theater-callout";
           callout.innerHTML =
-            "<strong>Peak reached:</strong> 8-bit hit <strong>3.659×</strong> (C367, Dec 30) and 16-bit hit <strong>2.691×</strong> (C368, Dec 30). Dashed ochre lines show Dec 29–30 dense baselines before sparse attention.";
+            "<strong>Latest " +
+            pt.commit +
+            ":</strong> " +
+            (n8 ? n8.val.toFixed(3) + "×" : "—") +
+            " (8-bit) / " +
+            (n16 ? n16.val.toFixed(3) + "×" : "—") +
+            " (16-bit). All-time peaks: <strong>3.659×</strong> (C367, Dec 30) and <strong>2.691×</strong> (C368, Dec 30).";
         } else {
           callout.className = "theater-callout";
           callout.innerHTML =
@@ -921,6 +939,7 @@
     // TAB 2: Length Overfitting / Goodhart's Law (C378, Jan 1, 2027)
     // =====================================================================
     function renderOverfitTab() {
+      panelHost.innerHTML = "";
       const lt = ob.length_transfer;
       if (!lt || !lt.series) {
         panelHost.appendChild(hEl("p", { class: "prose" }, "Length-transfer data unavailable in current snapshot."));
@@ -1369,6 +1388,7 @@
     // TAB 3: Watch a 4,000-token fold collapse (Proportional Wall-Clock Race)
     // =====================================================================
     function renderRaceTab() {
+      panelHost.innerHTML = "";
       const cfg = ob.long_inputs[st.raceTokens];
       const lanes = cfg.lanes;
       const stockS = cfg.stock_seconds;
@@ -1670,6 +1690,7 @@
     // TAB 4: 20 GPUs, one codebase (Speedup Bars <-> Stock-vs-Opt Dumbbells)
     // =====================================================================
     function renderGpusTab() {
+      panelHost.innerHTML = "";
       const rawRows = ob.gpu_fleet[st.gpuTokens].slice();
       const precKey = st.gpuPrec;
       const rows = rawRows

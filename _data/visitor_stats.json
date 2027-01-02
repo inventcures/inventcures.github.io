@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-29T09:43:39Z",
+  "updated": "2027-01-02T09:18:09Z",
   "since": "2026-11-04",
-  "total_visitors": 983,
+  "total_visitors": 1044,
   "countries": [
     {
       "code": "IN",
       "name": "India",
-      "count": 450
+      "count": 481
     },
     {
       "code": "US",
       "name": "United States",
-      "count": 257
+      "count": 271
     },
     {
       "code": "AU",
       "name": "Australia",
-      "count": 53
+      "count": 56
     },
     {
       "code": "GB",
@@ -31,7 +31,7 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "count": 18
+      "count": 22
     },
     {
       "code": "QA",
@@ -39,14 +39,19 @@
       "count": 17
     },
     {
+      "code": "DE",
+      "name": "Germany",
+      "count": 14
+    },
+    {
       "code": "JP",
       "name": "Japan",
       "count": 14
     },
     {
-      "code": "DE",
-      "name": "Germany",
-      "count": 13
+      "code": "KR",
+      "name": "South Korea",
+      "count": 12
     },
     {
       "code": "CH",
@@ -54,14 +59,9 @@
       "count": 10
     },
     {
-      "code": "KR",
-      "name": "South Korea",
-      "count": 9
-    },
-    {
       "code": "SE",
       "name": "Sweden",
-      "count": 7
+      "count": 8
     },
     {
       "code": "CA",
@@ -76,7 +76,12 @@
     {
       "code": "LK",
       "name": "Sri Lanka",
-      "count": 5
+      "count": 6
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "count": 4
     },
     {
       "code": "HK",
@@ -94,6 +99,11 @@
       "count": 4
     },
     {
+      "code": "TR",
+      "name": "Turkey",
+      "count": 4
+    },
+    {
       "code": "AR",
       "name": "Argentina",
       "count": 3
@@ -101,11 +111,6 @@
     {
       "code": "BR",
       "name": "Brazil",
-      "count": 3
-    },
-    {
-      "code": "CN",
-      "name": "China",
       "count": 3
     },
     {
@@ -121,11 +126,6 @@
     {
       "code": "IL",
       "name": "Israel",
-      "count": 3
-    },
-    {
-      "code": "TR",
-      "name": "Turkey",
       "count": 3
     },
     {
@@ -201,6 +201,11 @@
     {
       "code": "SA",
       "name": "Saudi Arabia",
+      "count": 1
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
       "count": 1
     }
   ]
